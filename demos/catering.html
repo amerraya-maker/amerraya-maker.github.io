@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mezzaria Catering, sample design</title>
+<meta name="description" content="Sample website design for a made-up catering company.">
+<!-- Sample design for a made-up business: keep search engines away -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap">
+<style>
+:root{color-scheme:light;--sea:#07658f;--sea2:#0a7cae;--deep:#043f5b;--wine:#6b1230;--saf:#ffc233;--ink:#16252d;--soft:#4c5f69;--line:#cfdde4;--white:#fff;--mist:#e9f4f9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}h3{font-size:23px}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--saf);outline-offset:3px;box-shadow:0 0 0 3px var(--deep)}
+.band{padding:clamp(56px,7vw,100px) max(5vw,18px)}
+.in{max-width:1240px;margin:auto}
+.head{display:grid;gap:14px;margin-bottom:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:8px;border:2px solid transparent;font-weight:700;text-decoration:none;background:var(--saf);color:#2b1a00;transition:transform .15s,background .15s}
+.btn:hover{background:#ffd163;transform:translateY(-2px)}
+.btn.line{background:none;border-color:currentColor;color:inherit}
+.btn.wine{background:var(--wine);color:#fff}.btn.wine:hover{background:#861a3f}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:#16252d;color:#fff;font-size:14px;padding:7px max(5vw,18px);text-align:center}
+.note p{max-width:none}
+.top{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;padding:0 max(5vw,18px)}
+.top .in{display:flex;align-items:center;gap:22px;min-height:70px}
+.brand{font:400 23px/1 "Young Serif",Georgia,serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+.top nav{display:flex;gap:4px}
+.top nav a{text-decoration:none;font-weight:600;padding:11px 12px;border-radius:6px}
+.top nav a:hover{background:#ffffff1f}
+.top .btn{min-height:44px;padding:6px 18px;white-space:nowrap}
+#burger{display:none;background:none;border:2px solid #ffffff80;border-radius:8px;min-height:44px;padding:4px 14px;font-weight:700;color:#fff}
+@media(max-width:940px){
+ #burger{display:block}
+ .top nav{display:none;position:absolute;inset:100% 0 auto;background:var(--deep);flex-direction:column;padding:8px max(5vw,18px) 20px}
+ .top nav.open{display:flex}.top nav a{padding:13px 4px;border-bottom:1px solid #ffffff26;border-radius:0}
+}
+@media(max-width:480px){.top .in{gap:10px}.brand{font-size:19px;white-space:normal}.top .btn{padding:6px 14px}.top .btn,#burger{flex:none}}
+</style>
+<div class="note" role="region" aria-label="About this preview"><p>Sample design. Mezzaria Catering is a made-up business.</p></div>
+<header class="top"><div class="in">
+  <a class="brand" href="#home">Mezzaria Catering</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#weddings">Weddings</a><a href="#menu">Build a menu</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="btn" href="#quote">Get a quote</a>
+  <button id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+</div></header>
+
+<main>
+<style>
+.hero{position:relative;color:#fff;background:var(--sea);overflow:hidden}
+.hero>.in{max-width:none;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);min-height:min(600px,72vh)}
+.say{display:grid;gap:22px;align-content:center;padding:56px 24px 56px max(5vw,18px,calc((100vw - 1240px)/2))}
+.say h1{font-size:clamp(38px,4.6vw,60px)}.say p{font-size:19px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.open{font-size:16px!important;font-weight:600}
+.heropic{position:relative}.heropic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:56% 50%}
+.heropic::after{content:"";position:absolute;inset:0 auto 0 0;width:22%;background:linear-gradient(90deg,var(--sea),transparent)}
+.strip{background:var(--deep);padding:22px max(5vw,18px) 26px}
+.strip p{font-weight:600;margin-bottom:12px}
+.spread{display:flex;gap:14px;overflow-x:auto;padding:5px;scrollbar-width:none}
+.pl{flex:1 0 112px;border:0;background:none;color:#fff;padding:0;text-align:center;font-weight:600;font-size:15px;line-height:1.3}
+.pl img{display:block;width:min(112px,100%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #fff;margin:0 auto 9px;transition:scale .2s,border-color .2s}
+.pl:hover img{scale:1.05}.pl[aria-pressed=true] img{border-color:var(--saf)}.pl[aria-pressed=true]{color:var(--saf)}
+@keyframes drop{from{opacity:0;scale:1.35}}
+@media(max-width:860px){.hero>.in{grid-template-columns:minmax(0,1fr)}.say{padding:44px max(5vw,18px) 30px}.heropic{height:min(74vw,480px)}.heropic::after{inset:0 0 auto;width:100%;height:18%;background:linear-gradient(var(--sea),transparent)}}
+</style>
+<section class="hero" id="home">
+  <div class="in"><div class="say">
+    <h1>A Lebanese table, set wherever you celebrate</h1>
+    <p>A kitchen in Broummana, cooking for weddings, baptisms, offices and family gatherings.</p>
+    <div class="cta"><a class="btn" href="#menu">Build your menu</a><a class="btn line" href="tel:+96100000000">Call 00 000 000</a></div>
+    <p class="open" id="open" aria-live="polite">Monday to Friday 9:00 to 19:30, Saturday 9:00 to 17:00</p>
+  </div><div class="heropic"><img alt="A pan of paella with shrimp and mussels" src="catering-photos/hero-paella.jpg"></div></div>
+  <div class="strip"><div class="in"><p>Tap a dish to add it to your menu</p><div class="spread" id="spread"></div></div></div>
+</section>
+
+<style>
+#weddings{background:var(--wine);color:#fff}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tabs button{min-height:46px;padding:8px 20px;border-radius:8px;border:2px solid #ffffff70;background:none;color:#fff;font-weight:700}
+.tabs button:hover{background:#ffffff1c}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--wine);border-color:#fff}
+.wed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);background:#fff;color:var(--ink);border-radius:14px;overflow:hidden;margin-top:24px}
+.cloth{background:repeating-linear-gradient(0deg,#ffffff0b 0 2px,transparent 2px 7px),var(--sea2);padding:26px;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:12px}
+.cloth img{width:clamp(62px,17%,104px);aspect-ratio:1;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 4px 8px #02263a59}
+.card{padding:clamp(24px,3.4vw,46px);display:grid;gap:20px;align-content:start}
+.card dl{margin:0;display:grid}
+.card dl div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:11px 0;border-top:1px solid var(--line)}
+.card dt{font-weight:700;color:var(--wine)}.card dd{margin:0}
+.card mark{background:#ffe6a3;color:inherit;padding:1px 0;border-radius:3px}
+@media(max-width:860px){.wed{grid-template-columns:minmax(0,1fr)}.cloth{padding:16px}}
+@media(max-width:480px){.card dl div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band" id="weddings"><div class="in">
+  <div class="head"><h2>Three wedding menus to start from</h2><p>Pick one as it is, or load it into the menu builder and change any dish.</p></div>
+  <div class="tabs" id="tiers" role="group" aria-label="Wedding menu"></div>
+  <div class="wed"><div class="cloth" id="wcloth" aria-hidden="true"></div><div class="card" id="wcard" aria-live="polite"></div></div>
+</div></section>
+
+<style>
+#menu{background:var(--mist)}
+.build{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:34px;align-items:start}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.tools button{min-height:44px;padding:7px 15px;border-radius:8px;border:1.5px solid #9dbccb;background:#fff;font-weight:600}
+.tools button:hover{border-color:var(--sea)}
+.tools button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.find{width:100%;min-height:50px;padding:10px 16px;border:1.5px solid #9dbccb;border-radius:8px;background:#fff;margin-bottom:12px}
+.dishes{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:14px}
+.dish{position:relative;display:flex;flex-direction:column;text-align:left;background:#fff;border:3px solid transparent;border-radius:12px;padding:0;overflow:hidden;transition:border-color .15s,transform .15s}
+.dish:hover{border-color:var(--sea2);transform:translateY(-2px)}
+.dish img{width:100%;aspect-ratio:1/.82;object-fit:cover;display:block}
+.dish span{padding:11px 13px 14px;line-height:1.3}.dish b{display:block;font-weight:600}.dish small{font-size:14px;color:var(--soft)}
+.dish i{position:absolute;top:9px;right:9px;width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;font:700 20px/1 Figtree,sans-serif;color:var(--sea);box-shadow:0 2px 6px #0005}
+.dish[aria-pressed=true]{border-color:var(--sea);background:#fff8e3}
+.dish[aria-pressed=true] i{background:var(--saf);color:#2b1a00}
+.table{position:sticky;top:92px;border-radius:14px;overflow:hidden;background:#fff}
+.table .cloth{min-height:250px;max-height:44vh;overflow-y:auto;padding:18px;align-content:flex-start;position:relative}
+.set{width:76px;border:0;background:none;padding:0;border-radius:50%;animation:drop .35s}
+.table .cloth .set img{width:76px;height:76px;display:block}
+.set:hover{opacity:.7}
+.slot{width:76px;height:76px;border-radius:50%;border:2px dashed #ffffff80}
+.tray{padding:20px 22px 22px;display:grid;gap:12px}
+.tray p{font-size:16px;color:var(--soft)}
+.tray .row{display:flex;gap:10px;flex-wrap:wrap}.tray .btn{flex:1}
+.txt{background:none;border:0;text-decoration:underline;min-height:44px;font-weight:600;padding:0 8px}
+#bar{display:none}
+@media(max-width:1020px){.build{grid-template-columns:minmax(0,1fr)}.table{position:static}
+ #bar.on{display:flex;position:fixed;z-index:19;inset:auto 0 0;background:var(--deep);color:#fff;padding:10px 18px;align-items:center;justify-content:space-between;gap:12px;font-weight:600}
+ #bar .btn{min-height:44px;padding:6px 18px}body.hasbar{padding-bottom:64px}}
+.fine{font-size:14.5px;color:var(--soft);margin-top:18px}
+@media(max-width:480px){.dishes{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+</style>
+<section class="band" id="menu"><div class="in">
+  <div class="head"><h2>Build your own menu</h2><p>Tap dishes to set them on the table. Your selection goes straight into your quote request.</p></div>
+  <div class="build">
+    <div>
+      <label class="sr" for="find">Search dishes</label>
+      <input class="find" id="find" type="search" placeholder="Search dishes, for example shrimp" autocomplete="off">
+      <div class="tools" id="cats" role="group" aria-label="Course"></div>
+      <div class="dishes" id="dishes"></div>
+      <p class="fine">The photos come from <a href="#credits">other photographers</a>. Drawn plates mark dishes that still need a photo.</p>
+    </div>
+    <aside class="table" aria-label="Your table">
+      <div class="cloth" id="cloth"></div>
+      <div class="tray"><h3 id="count" aria-live="polite"></h3><p id="mix"></p>
+        <div class="row"><a class="btn wine" href="#quote">Request a quote</a><button class="txt" id="clear">Clear table</button></div></div>
+    </aside>
+  </div>
+</div></section>
+
+<style>
+.serv{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px)}
+.serv ul{list-style:none;margin:0;padding:0}
+.serv li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;padding:22px 0;border-top:2px solid var(--ink);align-items:baseline}
+.serv li>strong{font:400 32px/1.05 "Young Serif",Georgia,serif;color:var(--wine)}
+.serv li b{display:block;font-size:19px}
+.serv .left{display:grid;gap:18px;align-content:start}
+@media(max-width:860px){.serv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.serv li{grid-template-columns:minmax(0,1fr);gap:6px}}
+</style>
+<section class="band" id="services"><div class="in serv">
+  <div class="left"><h2>We cook and set up. You enjoy your guests</h2>
+    <p>One kitchen looks after your event from the first message to the last plate.</p>
+    <p>This is sample text. A finished site would describe the company’s own services here.</p></div>
+  <ul>
+    <li><strong>Delivery</strong><div><b>Brought to your door</b>For small orders that only need to arrive hot and on time.</div></li>
+    <li><strong>Buffet</strong><div><b>Set up at your venue</b>Tables, dishes and warmers arranged before your guests arrive.</div></li>
+    <li><strong>Seated</strong><div><b>Served course by course</b>Plates planned around your schedule.</div></li>
+    <li><strong>Meetings</strong><div><b>Lunch for the office</b>Tell us how many people are coming and when they eat.</div></li>
+  </ul>
+</div></section>
+
+<style>
+#gallery{background:var(--deep);color:#fff;padding-right:0}
+#gallery .head{grid-template-columns:minmax(0,1fr) auto;align-items:end;padding-right:max(5vw,18px)}
+.arrows{display:flex;gap:8px}.arrows button{width:50px;height:50px;border-radius:50%;border:2px solid #ffffff80;background:none;color:#fff;font-size:22px}
+.arrows button:hover{background:#ffffff22}
+.reel{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 5vw 18px 4px;scrollbar-color:#ffffff60 transparent}
+.shot{flex:none;scroll-snap-align:start;border:0;padding:0;background:none;color:#fff;text-align:left}
+.pic{position:relative;display:block;height:290px;border-radius:12px;overflow:hidden;background:var(--sea2)}
+.pic .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:scale .4s}
+.shot:hover .ph{scale:1.04}
+.shot em{display:block;font-style:normal;font-weight:600;padding:12px 2px}
+dialog{border:0;padding:0;background:none;color:#fff;max-width:min(94vw,900px);width:100%}
+dialog::backdrop{background:#021b28ee}
+dialog .pic{height:min(74vh,480px)}dialog .ph{object-fit:contain!important;background:#021b28}
+@media(max-width:700px){.reel .pic{height:auto;width:min(78vw,290px)}}
+dialog .row{display:flex;align-items:center;gap:10px;padding-top:14px}dialog .row p{flex:1;font-weight:600}
+dialog button{min-height:46px;min-width:46px;border-radius:8px;border:2px solid #ffffff80;background:none;color:#fff;font-weight:700;padding:0 14px}
+</style>
+<section class="band" id="gallery"><div>
+  <div class="head"><h2>A closer look</h2><div class="arrows"><button id="gp" aria-label="Previous photos">←</button><button id="gn" aria-label="Next photos">→</button></div></div>
+  <div class="reel" id="reel" tabindex="0" role="group" aria-label="Dish photos"></div>
+</div></section>
+<dialog id="box" aria-label="Photo"><div class="pic" id="bigpic"></div><div class="row"><p id="cap"></p><button id="bp" aria-label="Previous photo">←</button><button id="bn" aria-label="Next photo">→</button><button id="bx">Close</button></div></dialog>
+
+<style>
+#quote{background:var(--saf);color:#2b1a00}
+.q{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:start}
+.q form{background:#fff;color:var(--ink);border-radius:14px;padding:clamp(20px,3vw,40px);display:grid;gap:24px}
+fieldset{border:0;padding:0;margin:0}legend,.f label{font-weight:700;padding:0;margin-bottom:8px;display:block}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick label{position:relative}
+.pick input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;margin:0}
+.pick span{display:block;padding:10px 16px;min-height:44px;border:1.5px solid #9dbccb;border-radius:8px;font-weight:600}
+.pick input:hover+span{border-color:var(--sea)}
+.pick input:checked+span{background:var(--sea);border-color:var(--sea);color:#fff}
+.pick input:focus-visible+span{outline:3px solid var(--saf);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.f input:not([type=range]),.f textarea{width:100%;min-height:50px;padding:10px 14px;border:1.5px solid #9dbccb;border-radius:8px;background:#fff}
+.g{display:flex;gap:18px;align-items:center}.g input[type=range]{flex:1;accent-color:var(--wine);height:44px}.g input[type=number]{width:100px!important;font-weight:700}
+.err{color:#a3102d;font-weight:600}.err:empty{display:none}
+.slip{position:sticky;top:92px;background:var(--wine);color:#fff;border-radius:14px;padding:clamp(20px,2.6vw,34px);display:grid;gap:18px}
+.slip pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.55 Figtree,sans-serif;max-height:320px;overflow:auto;border-block:1px solid #ffffff4d;padding:16px 0}
+.slip .row{display:grid;gap:10px}.slip small{font-size:14.5px}
+@media(max-width:860px){.q,.two{grid-template-columns:minmax(0,1fr)}.slip{position:static}}
+</style>
+<section class="band" id="quote"><div class="in">
+  <div class="head"><h2>Tell us about your event</h2><p>If you don't have every detail yet, a rough idea is fine.</p></div>
+  <div class="q">
+    <form id="form" novalidate>
+      <fieldset><legend>What are you hosting?</legend><div class="pick" id="occ"></div></fieldset>
+      <fieldset><legend>How will it be served?</legend><div class="pick" id="sty"></div></fieldset>
+      <div class="f"><label for="guests">How many guests?</label><div class="g"><input type="range" id="grange" min="5" max="500" step="5" value="50" aria-label="Guests slider"><input type="number" id="guests" min="5" max="5000" value="50" inputmode="numeric"></div></div>
+      <div class="two">
+        <div class="f"><label for="date">Date</label><input type="date" id="date"></div>
+        <div class="f"><label for="place">Venue or area</label><input id="place" autocomplete="off"></div>
+        <div class="f"><label for="name">Your name</label><input id="name" autocomplete="name"></div>
+        <div class="f"><label for="phone">Phone</label><input id="phone" type="tel" autocomplete="tel"></div>
+      </div>
+      <div class="f"><label for="notes">Anything else? Allergies, timing, setup</label><textarea id="notes" rows="3"></textarea></div>
+    </form>
+    <aside class="slip"><h3>Your request</h3><pre id="msg"></pre>
+      <p class="err" id="err" role="alert" style="color:#ffd9a0"></p>
+      <div class="row"><a class="btn" id="wa" href="#quote">Send on WhatsApp</a><a class="btn line" id="em" href="#quote">Send by email</a><button class="btn line" id="copy" type="button">Copy the text</button></div>
+      <small>Nothing is sent until you press send in WhatsApp or your email app.</small></aside>
+  </div>
+</div></section>
+
+<style>
+.con{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(2,minmax(0,1fr));gap:36px}
+.con h3{margin-bottom:12px}.con a{font-weight:600}
+.con .big{font:400 clamp(30px,3.6vw,44px)/1.1 "Young Serif",Georgia,serif;color:var(--wine);text-decoration:none;display:block;margin:12px 0}
+.hrs{width:100%;border-collapse:collapse}.hrs td{padding:9px 0;border-top:1px solid var(--line)}.hrs td+td{text-align:right;font-weight:600}
+.hrs .now td{color:var(--wine);font-weight:700}
+footer{background:var(--deep);color:#fff;padding:26px max(5vw,18px)}footer .in{display:flex;flex-wrap:wrap;gap:10px 26px}footer .in>p{margin-right:auto}footer details.in{display:block;margin-top:18px;font-size:14.5px}summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600}#clist{columns:300px;padding:0;list-style:none}#clist li{break-inside:avoid;margin-bottom:7px;overflow-wrap:anywhere}
+@media(max-width:860px){.con{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact"><div class="in con">
+  <div><h2>Talk to the kitchen</h2><a class="big" href="tel:+96100000000">+961 00 000 000</a><a href="mailto:hello@mezzaria.example">hello@mezzaria.example</a></div>
+  <div><h3>Opening hours</h3><table class="hrs" id="hrs"><tbody><tr><td>Monday to Friday</td><td>9:00 to 19:30</td></tr><tr><td>Saturday</td><td>9:00 to 17:00</td></tr><tr><td>Sunday</td><td>By appointment</td></tr></tbody></table></div>
+  <div><h3>Find us</h3><p>Broummana, Lebanon</p><p style="margin-top:12px"><a href="https://www.google.com/maps/search/?api=1&query=Broummana+Lebanon" target="_blank" rel="noopener">Open in Google Maps</a></p></div>
+</div></section>
+</main>
+<footer><div class="in"><p>Mezzaria Catering, Broummana</p><span>Sample design by Amer Raya</span></div><details class="in" id="credits"><summary>Photo credits</summary><p>Dish photos from Wikimedia Commons, cropped to fit.</p><ul id="clist"></ul></details></footer>
+<div id="bar"><span id="barn"></span><a class="btn" href="#quote">Request a quote</a></div>
+
+<script>
+const DISH_PHOTOS={"Oriental Chicken (Ouze)":"catering-photos/oriental-chicken-ouze.jpg","Sayadieh":"catering-photos/sayadieh.jpg","Moghrabieh":"catering-photos/moghrabieh.jpg","Kebeh bel Saynieh":"catering-photos/kebeh-bel-saynieh.jpg","Frykeh with Beef or Chicken":"catering-photos/frykeh-with-beef-or-chicken.jpg","Chicken with Rice":"catering-photos/chicken-with-rice.jpg","Chicken Curry":"catering-photos/chicken-curry.jpg","Rice with Shrimp":"catering-photos/rice-with-shrimp.jpg","Rooster with Wine":"catering-photos/rooster-with-wine.jpg","Shawarma Beef or Chicken":"catering-photos/shawarma-beef-or-chicken.jpg","Makanek":"catering-photos/makanek.jpg","Soujouk":"catering-photos/soujouk.jpg","Chicken Wings":"catering-photos/chicken-wings.jpg","Roast Cordon Bleu":"catering-photos/roast-cordon-bleu.jpg","Beef Stroganoff":"catering-photos/beef-stroganoff.jpg","Lasagna Bolognese":"catering-photos/lasagna-bolognese.jpg","Chicken Parmesan":"catering-photos/chicken-parmesan.jpg","Chicken Noodle":"catering-photos/chicken-noodle.jpg","Artichoke Gratin":"catering-photos/artichoke-gratin.jpg","Quiche":"catering-photos/quiche.jpg","Tabbouleh":"catering-photos/tabbouleh.jpg","Fattouche":"catering-photos/fattouche.jpg","Greek Salad":"catering-photos/greek-salad.jpg","Russian Salad":"catering-photos/russian-salad.jpg","Labneh":"catering-photos/labneh.jpg","Labneh with Garlic":"catering-photos/labneh-with-garlic.jpg","Shanklish":"catering-photos/shanklish.jpg","Batata Bkezbara":"catering-photos/batata-bkezbara.jpg","Cheese Fatayer":"catering-photos/cheese-fatayer.jpg","Spring Rolls":"catering-photos/spring-rolls.jpg","Lahm Baajin":"catering-photos/lahm-baajin.jpg","Pizza":"catering-photos/pizza.jpg","Zaatar":"catering-photos/zaatar.jpg","Rosto Sandwich":"catering-photos/rosto-sandwich.jpg","Chicken Sandwich":"catering-photos/chicken-sandwich.jpg","Ham Sandwich":"catering-photos/ham-sandwich.jpg","Cheese & Ham Sandwich":"catering-photos/cheese-ham-sandwich.jpg","Crab Sandwich":"catering-photos/crab-sandwich.jpg","Tuna Sandwich":"catering-photos/tuna-sandwich.jpg","Halloumi Sandwich":"catering-photos/halloumi-sandwich.jpg","Salmon Sandwich":"catering-photos/salmon-sandwich.jpg","Tarte":"catering-photos/tarte.jpg","Gateaux Soirée":"catering-photos/gateaux-soiree.jpg","Éclair":"catering-photos/eclair.jpg","Croissant":"catering-photos/croissant.jpg","Assmalyieh":"catering-photos/assmalyieh.jpg","Kashttayleh":"catering-photos/kashttayleh.jpg","Znoud al Set":"catering-photos/znoud-al-set.jpg","Namoura":"catering-photos/namoura.jpg","Maamoul":"catering-photos/maamoul.jpg","Madlouka":"catering-photos/madlouka.jpg","Sfouf":"catering-photos/sfouf.jpg","Oriental Sweets":"catering-photos/oriental-sweets.jpg","Kebbet Samak":"catering-photos/kebbet-samak.jpg","Kebet Djej":"catering-photos/kebet-djej.jpg","Shawarma Lahme":"catering-photos/shawarma-lahme.jpg","Shawarma Djej":"catering-photos/shawarma-djej.jpg","Macheweh Mchakal":"catering-photos/macheweh-mchakal.jpg","Saj Collection":"catering-photos/saj-collection.jpg","Knefe Bjeben":"catering-photos/knefe-bjeben.jpg","Kasbeh":"catering-photos/kasbeh.jpg","Sfiha":"catering-photos/sfiha.jpg","Kharouf Mehshi":"catering-photos/kharouf-mehshi.jpg","Rice with Chicken":"catering-photos/rice-with-chicken.jpg","Baaklawa":"catering-photos/baaklawa.jpg","Maamoul Mad":"catering-photos/maamoul-mad.jpg","Petits Fours":"catering-photos/petits-fours.jpg","Spanish Paella":"catering-photos/spanish-paella.jpg"};
+const CREDITS=[["Oriental Chicken (Ouze)", "Saraabdallat", "CC BY-SA 4.0", "%D8%A3%D9%88%D8%B2%D9%8A_(%D9%82%D9%88%D8%B2%D9%8A).jpg"], ["Sayadieh", "young shanahan", "CC BY 2.0", "Fish_Sayadieh.jpg"], ["Moghrabieh", "Rotana Nawwaf Al Hasanat", "CC BY-SA 4.0", "%D9%85%D9%81%D8%AA%D9%88%D9%84.jpg"], ["Kebeh bel Saynieh", "Miansari66", "Public domain", "Kibbe_bi_sanneyah.JPG"], ["Frykeh with Beef or Chicken", "Saraabdallat", "CC BY-SA 4.0", "%D9%81%D8%B1%D9%8A%D9%83%D8%A9.jpg"], ["Chicken with Rice", "Mauro Cateb", "CC BY-SA 3.0", "Syrian-style_rice_dish.jpg"], ["Chicken Curry", "rovingI", "CC BY 2.0", "Chicken_Curry_(490198749).jpg"], ["Rice with Shrimp", "Forssa01", "CC BY 4.0", "Bowl_of_homemade_shrimp_fried_rice_-_Forsythe_0.jpg"], ["Rooster with Wine", "Beck", "CC BY 2.0", "Gourmet_coq_au_vin.jpg"], ["Shawarma Beef or Chicken", "Dr. Chinchu C.", "CC BY 4.0", "Loaded_Shawarma.jpg"], ["Makanek", "Bapak Alex", "CC BY 4.0", "Makanek.jpg"], ["Soujouk", "Off-shell", "CC BY-SA 4.0", "Sujuk_in_Germany.jpg"], ["Chicken Wings", "JIP", "CC BY-SA 4.0", "Chicken_wings_as_a_night_snack.jpg"], ["Roast Cordon Bleu", "Ralff Nestor Nacor", "CC BY-SA 4.0", "Chicken_Cordon_Bleu,_Dec_2025.jpg"], ["Beef Stroganoff", "Pittaya Sroilong", "CC BY 2.0", "Beef_Stroganoff-02_cropped.jpg"], ["Lasagna Bolognese", "Breville USA", "CC BY 2.0", "Meaty_Lasagna_8of8_(8736299782).jpg"], ["Chicken Parmesan", "Bahnfrend", "CC BY-SA 4.0", "Chicken_Parmigiana,_Bar_Apothecary,_2026_(02).jpg"], ["Chicken Noodle", "jeffreyw", "CC BY 2.0", "Noodle_stir_fry_with_chicken,_shrimp,_and_broccoli_(18471621051).jpg"], ["Artichoke Gratin", "transcendancing", "CC BY-SA 2.0", "Raka_made_artichoke_gratin_toast_for_dinner!_Recipe_courtesy_of_@smittenkitchen._Sunday_night_easiness!_-mycookingadventures_-vegcookingadventures_(36997891514).jpg"], ["Quiche", "Claude Humbert", "CC BY-SA 4.0", "54._Quiche_lorraine.jpg"], ["Tabbouleh", "Bahnfrend", "CC BY-SA 4.0", "Tabuleh,_Petra_Restaurant,_2026_(01).jpg"], ["Fattouche", "Arousing Appetites", "CC BY-SA 3.0", "Fattoush_mixed-salad.jpg"], ["Greek Salad", "cyclonebill", "CC BY-SA 2.0", "Flickr_-_cyclonebill_-_Gr%C3%A6sk_salat.jpg"], ["Russian Salad", "Carlosdisogra", "CC BY-SA 4.0", "Ensalada_rusa_argentina.JPG"], ["Labneh", "Omernos", "Public domain", "Labneh01.jpg"], ["Labneh with Garlic", "Leslie Seaton", "CC BY 2.0", "Labneh_(5196911587).jpg"], ["Shanklish", "Charles Haynes", "CC BY-SA 2.0", "Shanklish.jpg"], ["Batata Bkezbara", "secretlondon123", "CC BY-SA 2.0", "Batata_harra.jpg"], ["Cheese Fatayer", "Maksym Kozlenko", "CC BY-SA 4.0", "2019-07-27_Turkish_pide_with_cheese_at_Istanbul_restaurant.jpg"], ["Spring Rolls", "Douglas Perkins", "CC BY 4.0", "Spring_rolls_in_Thailand..jpg"], ["Lahm Baajin", "Benoît Prieur", "CC0", "Armenian_lahmacun_(1).JPG"], ["Pizza", "Mario56", "CC BY-SA 3.0", "Margherita_Originale.JPG"], ["Zaatar", "Nsaum75", "CC BY-SA 3.0", "Israeli_zaatar_manakeesh.jpg"], ["Rosto Sandwich", "Bobsama", "CC BY 3.0", "Roast_Beef_Grinder.JPG"], ["Chicken Sandwich", "Tmannya", "CC BY-SA 3.0", "Chicken_sandwich.jpg"], ["Ham Sandwich", "Fancy steve", "CC BY-SA 3.0", "Ham_sandwich.jpg"], ["Cheese & Ham Sandwich", "Missvain", "CC BY 4.0", "Korbel_Champagne_Cellars_-_November_2021_-_Sarah_Stierch_08.jpg"], ["Crab Sandwich", "Andy Li", "CC0", "Crab_roll_-_Brighton_Smokehouse_2025-08-09.jpg"], ["Tuna Sandwich", "jeffreyw", "CC BY 2.0", "Tuna_salad_sandwich_(1).jpg"], ["Halloumi Sandwich", "Andy Li", "CC0", "Halloumi_%26_Roasted_Vegetables_sandwich_-_Sunbirds_2023-09-14.jpg"], ["Salmon Sandwich", "HaJunkiyada", "CC BY-SA 4.0", "Liat_Portal_for_Foodie_Disorder_-_Homemade_smoked_salmon_sandwich_with_Israeli_salad.jpg"], ["Tarte", "kartynas", "CC0", "Fruit_tart.png"], ["Gateaux Soirée", "Thomon", "CC BY-SA 4.0", "Petits_g%C3%A2teaux_dans_une_p%C3%A2tisserie_de_Paris.jpg"], ["Éclair", "georgie_grd", "CC BY-SA 2.0", "Eclairs_with_chocolate_icing_at_Cafe_Blue_Hills.jpg"], ["Croissant", "Scott Dexter", "CC BY-SA 2.0", "Two_croissants_on_a_plate_(7326367390).jpg"], ["Assmalyieh", "Theipu", "CC0", "Knafeh_From_Yaffa_Knafeh.jpg"], ["Kashttayleh", "Penny Richards", "CC0", "Ashta2024.png"], ["Znoud al Set", "MOs810", "CC BY-SA 4.0", "2015,_Fair_Smaki_Regionow,_Poznan_(29).JPG"], ["Namoura", "stu_spivack", "CC BY-SA 2.0", "Basboosa.jpg"], ["Maamoul", "روتانا", "CC BY 4.0", "Ma%27amoul_Filled_with_Dates_and_Nuts.jpg"], ["Madlouka", "Nabeel Nafisah Sweets", "CC BY-SA 4.0", "Madlouka_Shamiah.jpg"], ["Sfouf", "celinecelines", "CC BY-SA 2.0", "Sfoufs_(8280943024)_(cropped).jpg"], ["Oriental Sweets", "Chitrapa", "CC BY-SA 4.0", "Baklava_displayed_on_a_white_plate.jpg"], ["Kebbet Samak", "Fjmustak", "CC BY-SA 4.0", "%D9%83%D8%A8%D9%8A%D8%A8%D8%A9.jpg"], ["Kebet Djej", "Bazel", "CC BY-SA 3.0", "Kibbeh3.jpg"], ["Shawarma Lahme", "Arnold Gatilao", "CC BY 2.0", "Lamb_Shawarma_Plate_(17179708416).jpg"], ["Shawarma Djej", "Andy Li", "CC0", "Chicken_Shawarma_Platter_-_Lavash_2025-02-10.jpg"], ["Macheweh Mchakal", "pelican", "CC BY-SA 2.0", "Mixed_Grill_(7518971458).jpg"], ["Saj Collection", "Elie.ghob", "CC BY-SA 4.0", "Zaatar_Mankousheh.jpg"], ["Knefe Bjeben", "Sarah Canbel", "CC BY-SA 4.0", "Kanafeh_Nabulsieh.jpg"], ["Kasbeh", "Poupou l'quourouce", "CC BY 4.0", "Preparing_Chicken_Liver_06.JPG"], ["Sfiha", "Bazel", "Public domain", "Sfiha2.jpg"], ["Kharouf Mehshi", "Fjmustak", "CC BY-SA 4.0", "%D8%AE%D8%B1%D9%88%D9%81_%D9%85%D8%AD%D8%B4%D9%8A_03.jpg"], ["Rice with Chicken", "Basel15", "Public domain", "Kabsa.jpg"], ["Baaklawa", "Sakaman", "CC BY-SA 4.0", "Baklava(1).png"], ["Maamoul Mad", "Fjmustak", "CC BY-SA 4.0", "%D9%83%D8%B9%D9%83_%D9%88%D9%85%D8%B9%D9%85%D9%88%D9%84.jpg"], ["Petits Fours", "Thomas Claveirole", "CC BY-SA 2.0", "Petits_Fours_283819318.jpg"], ["Spanish Paella", "Brillante", "CC BY-SA 4.0", "Paella-mixta.jpg"]];
+</script>
+<script>
+{
+/* ---------- Edit the menu here ----------
+   Each dish: name | short explanation (optional). Its photo is in the catering-photos folder; DISH_PHOTOS above links each name to its file. */
+const MENU = {
+"Mains":`Spanish Paella
+Oriental Chicken (Ouze)|Spiced rice, chicken and nuts
+Sayadieh|Fish with caramelised onion rice
+Moghrabieh|Lebanese couscous pearls
+Kebeh bel Saynieh|Baked kibbeh in a tray
+Frykeh with Beef or Chicken|Smoked green wheat
+Grape Leaves with Lamb Chops
+Leg of Lamb with Vegetables
+Chicken with Rice
+Chicken Curry
+Rice with Shrimp
+Rooster with Wine
+Shawarma Beef or Chicken
+Makanek|Small spiced sausages
+Soujouk|Spicy cured sausage
+Chicken Wings
+Rosto with Vegetables
+Roast Cordon Bleu
+Beef Stroganoff
+Lasagna Bolognese
+Chicken Parmesan
+Chicken Noodle
+Artichoke Gratin
+Quiche`,
+"Salads":`Tabbouleh|Parsley, tomato and bulgur
+Fattouche|Crisp bread and sumac
+Rocca Salad with Mushrooms
+Greek Salad
+Caesar Salad
+Crab Salad
+Salad Avocado and Crab
+Shrimp and Avocado Salad
+Pasta Tuna or Chicken
+Exotic Salad
+Salad Panachée
+Russian Salad`,
+"Appetizers":`Hommos|Chickpea and tahini dip
+Moutabbal|Smoky aubergine dip
+Labneh|Strained yoghurt
+Labneh with Garlic
+Shanklish|Aged, spiced cheese
+Vine Leaves|Stuffed grape leaves
+Hindbeh|Dandelion with fried onion
+Batata Bkezbara|Potatoes with coriander
+Canape`,
+"Pastries":`Spinach Fatayer
+Fatayer Mouhamara|Red pepper filling
+Cheese Fatayer
+Sambousik|Crisp filled half-moons
+Kebbeh Kras|Fried kibbeh shells
+Cheese Rakakat|Thin cheese rolls
+Spring Rolls
+Lahm Baajin|Thin meat flatbread
+Pizza
+Zaatar|Thyme flatbread`,
+"Sandwiches":`Rosto Sandwich
+Chicken Sandwich
+Ham Sandwich
+Cheese & Ham Sandwich
+Crab Sandwich
+Tuna Sandwich
+Halloumi Sandwich
+Salmon Sandwich
+Canape Sandwich`,
+"Desserts":`Tarte
+Gateaux Soirée|Bite-size cakes
+Éclair
+Croissant
+Assmalyieh|Crisp pastry threads and cream
+Kashttayleh|Clotted cream sweets
+Znoud al Set|Cream-filled fried rolls
+Namoura|Semolina cake in syrup
+Maamoul|Filled shortbread
+Madlouka
+Sfouf|Turmeric cake
+Oriental Sweets`,
+"Wedding extras":`Samke Harra|Spicy baked fish
+Kebbet Samak|Fish kibbeh
+Kebet Djej|Chicken kibbeh
+Rocca Salad
+Shrimp Salad
+Shawarma Lahme|Beef shawarma
+Shawarma Djej|Chicken shawarma
+Macheweh Mchakal|Mixed grill
+Saj Collection
+Knefe Bjeben|Warm cheese pastry
+Seasonal Fruits Table
+Kasbeh|Liver
+Sfiha|Small meat pies
+Kharouf Mehshi|Stuffed lamb
+Rice with Chicken
+Baaklawa
+Maamoul Mad|Layered maamoul
+Petits Fours`};
+const W = {
+Gold:{t:"Our richest menu, from a full mezze to the grill.",c:{Appetizer:"Hommos,Moutabbal,Labneh,Vine Leaves,Shanklish,Chicken Wings,Samke Harra,Makanek,Soujouk",Starter:"Sambousik,Spinach Fatayer,Cheese Rakakat,Kebbet Samak,Kebet Djej",Salad:"Tabbouleh,Fattouche,Rocca Salad,Shrimp Salad",Main:"Shawarma Lahme,Shawarma Djej,Macheweh Mchakal,Saj Collection",Dessert:"Knefe Bjeben,Kashttayleh,Assmalyieh,Seasonal Fruits Table"}},
+Platinum:{t:"A balanced choice from every course.",c:{Appetizer:"Hommos,Moutabbal,Labneh,Vine Leaves,Shanklish,Kasbeh,Chicken Wings",Starter:"Sambousik,Spinach Fatayer,Cheese Rakakat,Sfiha,Kebbeh Kras,Pizza",Salad:"Tabbouleh,Fattouche,Rocca Salad,Crab Salad",Main:"Beef Stroganoff,Kharouf Mehshi",Dessert:"Gateaux Soirée,Assmalyieh,Seasonal Fruits Table"}},
+Silver:{t:"Made for small to medium weddings.",c:{Appetizer:"Hommos,Moutabbal,Labneh,Vine Leaves,Makanek,Soujouk",Starter:"Sambousik,Spinach Fatayer,Cheese Rakakat,Sfiha,Kebbeh Kras",Salad:"Tabbouleh,Fattouche,Rocca Salad",Main:"Sayadieh,Rice with Chicken",Dessert:"Baaklawa,Maamoul Mad,Petits Fours,Seasonal Fruits Table"}}};
+/* Gallery: dish name, caption */
+const PHOTOS=[["Macheweh Mchakal","Mixed grill"],["Tabbouleh","Tabbouleh"],["Baaklawa","Baaklawa with pistachio"],["Greek Salad","Greek salad"],["Kebeh bel Saynieh","Kibbeh baked in a tray"],["Petits Fours","Petits fours"],["Shawarma Djej","Chicken shawarma"],["Tarte","Fruit tart"],["Maamoul","Maamoul"],["Oriental Sweets","Oriental sweets"]];
+
+const $=i=>document.getElementById(i), esc=s=>s.replace(/[&<>"']/g,c=>"&#"+c.charCodeAt()+";");
+const D={};
+for(const c in MENU) for(const l of MENU[c].split("\n")){const [n,g]=l.split("|");D[n]={n,g:g||"",c}}
+
+/* Dishes without a photo get a drawn plate: [kind, food colors] */
+const DRAWN={
+"Hommos":["dip","#e6cf9c","#c98a2b"],"Moutabbal":["dip","#d9d0b4","#8f2f3c"],
+"Hindbeh":["leaf","#3f5a26","#6d7f35","#b9772e"],"Rocca Salad":["leaf","#4c7a2c","#7fa544","#c93a2e"],"Rocca Salad with Mushrooms":["leaf","#4c7a2c","#7fa544","#e3d5bd"],
+"Caesar Salad":["leaf","#8db255","#c5d68a","#dcb673"],"Exotic Salad":["leaf","#8db255","#f0a53a","#e8604c"],"Crab Salad":["leaf","#f3d9cf","#e8705c","#9cbf62"],"Salad Panachée":["leaf","#8db255","#d9432f","#f3c04a"],
+"Salad Avocado and Crab":["leaf","#a9c25d","#e8705c","#f3e3d3"],"Shrimp Salad":["leaf","#f2a27e","#8db255","#f6d9c4"],"Shrimp and Avocado Salad":["leaf","#f2a27e","#a9c25d","#6f9437"],"Pasta Tuna or Chicken":["leaf","#ecd08a","#d9b45f","#7a9b45"],
+"Vine Leaves":["roll","#4d5a26","#6a7a35"],"Grape Leaves with Lamb Chops":["roll","#4d5a26","#8a5230"],"Cheese Rakakat":["roll","#d99a45","#efc27c"],"Kebbeh Kras":["roll","#7a4521","#9c6032"],
+"Sambousik":["fold","#dba552","#c2843a"],"Spinach Fatayer":["fold","#e0b569","#5c7a33"],"Fatayer Mouhamara":["fold","#e0a65c","#b9402a"],
+"Samke Harra":["leaf","#e9d7bd","#c94f2c","#7a9b45"],"Rosto with Vegetables":["leaf","#8a4b2c","#e8862f","#7a9b45"],"Leg of Lamb with Vegetables":["leaf","#7d4326","#e8862f","#d8b45a"],
+"Canape":["bite","#e8604c","#f0dcb4","#7a9b45"],"Canape Sandwich":["bite","#f0dcb4","#7a9b45","#d9432f"],"Seasonal Fruits Table":["bite","#f0953a","#d8304a","#8db255"]};
+const plate=n=>{
+  const [kind,...c]=DRAWN[n];let s=[...n].reduce((a,x)=>a*31+x.charCodeAt()|0,7)>>>0;const r=()=>(s=(s*1664525+1013904223)>>>0)/4294967296;
+  const ring=(k,R,f)=>Array.from({length:k},(_,i)=>{const a=(i+.5*(R<50))/k*360;return `<g transform="translate(145 145) rotate(${a.toFixed(1)}) translate(0 -${R})">${f(c[i%c.length],i)}</g>`}).join("");
+  const F={
+   dip:()=>`<circle cx="145" cy="145" r="80" fill="${c[0]}"/><path d="M145 145m-12 0a12 12 0 0 1 26 0a28 28 0 0 1-54 2a42 42 0 0 1 82-4a56 56 0 0 1-108 8" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/>`+Array.from({length:13},()=>`<circle cx="${95+r()*100}" cy="${95+r()*100}" r="${3+r()*4}" fill="${c[1]}"/>`).join(""),
+   leaf:()=>Array.from({length:64},(_,i)=>{const a=r()*6.283,d=Math.sqrt(r())*70;return `<ellipse cx="${(145+d*Math.cos(a)).toFixed(1)}" cy="${(145+d*Math.sin(a)).toFixed(1)}" rx="${(12+r()*9).toFixed(1)}" ry="${(6+r()*6).toFixed(1)}" fill="${c[i%7<4?0:i%7<6?1:2]}" transform="rotate(${r()*180|0} ${(145+d*Math.cos(a)).toFixed(1)} ${(145+d*Math.sin(a)).toFixed(1)})"/>`}).join(""),
+   roll:()=>[[18,66],[10,30]].map(([k,R])=>ring(k,R,x=>`<rect x="-9" y="-20" width="18" height="40" rx="9" fill="${x}"/><path d="M-4 -12V10" stroke="#fff" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"/>`)).join(""),
+   fold:()=>[[11,62],[5,24]].map(([k,R])=>ring(k,R,()=>`<path d="M0 -20L20 16Q0 24 -20 16Z" fill="${c[0]}"/><path d="M0 -12V9M0 9L13 14M0 9L-13 14" stroke="${c[1]}" stroke-width="4" stroke-linecap="round"/>`)).join(""),
+   bite:()=>[[13,68],[7,34],[1,0]].map(([k,R])=>ring(k,R,x=>`<circle r="14" fill="${x}"/><circle r="6" cy="-2" fill="#fff" fill-opacity=".55"/>`)).join("")};
+  return "data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="28 28 234 234"><rect width="290" height="290" fill="#0a7cae"/><path d="M0 48H290M0 242H290M48 0V290M242 0V290" stroke="#fff" stroke-opacity=".14" stroke-width="18"/><circle cx="148" cy="152" r="122" fill="#02263a" fill-opacity=".35"/><circle cx="145" cy="145" r="120" fill="#fff"/><circle cx="145" cy="145" r="96" fill="#eef3f5"/>${F[kind]()}</svg>`);
+};
+const art=n=>DISH_PHOTOS[n]||(DISH_PHOTOS[n]=plate(n));
+const PICS=Object.fromEntries(PHOTOS.map(p=>[p[0],[art(p[0]),290,290]]));
+
+/* ---------- State ---------- */
+const KEY="mezzaria-draft";let S={p:[],base:""},cat="Mains",tier="Gold";
+let draft={};try{draft=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+S.p=(draft.p||[]).filter(n=>D[n]);S.base=W[draft.base]?draft.base:"";
+const toggle=n=>{S.p=S.p.includes(n)?S.p.filter(x=>x!=n):[...S.p,n];if(!S.p.length)S.base="";sync()};
+const pl=(n,w)=>n+" "+w+(n==1?"":"es");
+
+/* Dishes under the home photo */
+$("spread").innerHTML=["Spanish Paella","Hommos","Vine Leaves","Kebbeh Kras","Spinach Fatayer","Cheese Rakakat","Samke Harra","Exotic Salad","Seasonal Fruits Table"].map(n=>`<button class="pl" data-n="${n}" aria-pressed="false"><img loading="lazy" src="${art(n)}" alt="">${n=="Seasonal Fruits Table"?"Seasonal fruit":n}</button>`).join("");
+
+/* Weddings */
+const dishesOf=t=>Object.values(W[t].c).flatMap(x=>x.split(","));
+function wed(){
+  $("tiers").innerHTML=Object.keys(W).map(t=>`<button data-t="${t}" aria-pressed="${t==tier}">${t}</button>`).join("");
+  const all=dishesOf(tier),rest=new Set(Object.keys(W).filter(t=>t!=tier).flatMap(dishesOf));
+  $("wcloth").innerHTML=all.map(n=>`<img loading="lazy" src="${art(n)}" alt="">`).join("");
+  $("wcard").innerHTML=`<div><h3 style="font-size:32px;margin-bottom:8px">${tier} menu</h3><p>${W[tier].t} ${all.length} dishes, plus soft drinks and water. <mark>Marked</mark> dishes come only with ${tier}.</p></div><dl>${Object.entries(W[tier].c).map(([c,l])=>`<div><dt>${c}</dt><dd>${l.split(",").map(n=>rest.has(n)?n:`<mark>${n}</mark>`).join(", ")}</dd></div>`).join("")}</dl><button class="btn wine" id="load">Start from the ${tier} menu</button>`;
+}
+$("tiers").onclick=e=>{const t=e.target.dataset.t;if(t){tier=t;wed();$("tiers").querySelector(`[data-t=${t}]`).focus()}};
+$("wcard").onclick=e=>{if(e.target.id=="load"){S.p=dishesOf(tier);S.base=tier;const o=document.querySelector('#occ input[value="Wedding"]');o.checked=true;sync();$("menu").scrollIntoView()}};
+
+/* Builder */
+function list(){
+  const q=$("find").value.trim().toLowerCase(),show=Object.values(D).filter(d=>q?(d.n+" "+d.g+" "+d.c).toLowerCase().includes(q):d.c==cat);
+  $("cats").innerHTML=Object.keys(MENU).map(c=>`<button data-c="${c}" aria-pressed="${!q&&c==cat}">${c}</button>`).join("");
+  $("dishes").innerHTML=show.map(d=>{const on=S.p.includes(d.n);return `<button class="dish" data-n="${esc(d.n)}" aria-pressed="${on}"><img loading="lazy" src="${art(d.n)}" alt=""><span><b>${esc(d.n)}</b>${d.g?`<small>${d.g}</small>`:""}</span><i aria-hidden="true">${on?"✓":"+"}</i></button>`}).join("")||`<p>No dish matches that search. Try another word, or mention it in your quote request.</p>`;
+}
+$("find").oninput=list;
+$("cats").onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;$("find").value="";list();$("cats").querySelector(`[data-c="${c}"]`).focus()}};
+$("dishes").onclick=$("spread").onclick=$("cloth").onclick=e=>{const b=e.target.closest("[data-n]");if(b)toggle(b.dataset.n)};
+$("clear").onclick=()=>{S.p=[];S.base="";sync()};
+let shown=[];
+function table(){
+  const c=$("cloth");
+  c.querySelectorAll(".slot").forEach(x=>x.remove());
+  c.querySelectorAll(".set").forEach(x=>S.p.includes(x.dataset.n)||x.remove());
+  for(const n of S.p)if(![...c.children].some(x=>x.dataset.n==n)){const b=document.createElement("button");b.className="set";b.dataset.n=n;b.title=n;b.setAttribute("aria-label","Remove "+n);b.innerHTML=`<img loading="lazy" src="${art(n)}" alt="">`;c.append(b);if(shown.length)c.scrollTop=c.scrollHeight}
+  for(let i=S.p.length;i<8;i++)c.insertAdjacentHTML("beforeend",'<span class="slot"></span>');
+  shown=[...S.p];
+  $("count").textContent=S.p.length?pl(S.p.length,"dish")+" on your table":"Your table is ready to set";
+  const by={};S.p.forEach(n=>by[D[n].c]=(by[D[n].c]||0)+1);
+  $("mix").textContent=S.p.length?(S.base?`Started from the ${S.base} wedding menu. `:"")+Object.entries(by).map(([k,v])=>k+" "+v).join(", ")+". Tap a plate to remove it.":"Choose a dish from the list and it appears here.";
+  $("clear").hidden=!S.p.length;$("bar").classList.toggle("on",!!S.p.length);document.body.classList.toggle("hasbar",!!S.p.length);$("barn").textContent=pl(S.p.length,"dish")+" chosen";
+}
+
+/* Gallery */
+const shot=([k,c],alt="")=>`<img class="ph" loading="lazy" src="${PICS[k][0]}" width="${PICS[k][1]}" height="${PICS[k][2]}" alt="${alt}">`;
+$("reel").innerHTML=PHOTOS.map((p,i)=>`<button class="shot" data-i="${i}"><span class="pic" style="aspect-ratio:${PICS[p[0]][1]}/${PICS[p[0]][2]}">${shot(p)}</span><em>${p[1]}</em></button>`).join("");
+const slide=d=>$("reel").scrollBy({left:d*$("reel").clientWidth*.75,behavior:"smooth"});
+$("gp").onclick=()=>slide(-1);$("gn").onclick=()=>slide(1);
+$("reel").onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();slide(d)}};
+let at=0;const big=i=>{at=(i+PHOTOS.length)%PHOTOS.length;$("bigpic").innerHTML=shot(PHOTOS[at],PHOTOS[at][1]);$("cap").textContent=PHOTOS[at][1]};
+$("reel").onclick=e=>{const b=e.target.closest(".shot");if(b){big(+b.dataset.i);$("box").showModal()}};
+$("bp").onclick=()=>big(at-1);$("bn").onclick=()=>big(at+1);$("bx").onclick=()=>$("box").close();
+$("box").onclick=e=>{if(e.target==$("box"))$("box").close()};
+$("box").onkeydown=e=>{if(e.key=="ArrowLeft")big(at-1);if(e.key=="ArrowRight")big(at+1)};
+
+/* Quote */
+const radios=(id,name,l)=>$(id).innerHTML=l.map((v,i)=>`<label><input type="radio" name="${name}" id="${name}${i}" value="${v}"><span>${v}</span></label>`).join("");
+radios("occ","occasion",["Wedding","Engagement","Baptism","Eucharist","Birthday party","Corporate event","Funeral","Other"]);
+radios("sty","style",["Seated","Buffet","Other"]);
+const now=new Date(),pad=n=>String(n).padStart(2,"0");$("date").min=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+const val=n=>document.querySelector(`[name=${n}]:checked`)?.value||"";
+const F=["guests","date","place","name","phone","notes"];
+for(const k of F)if(draft[k])$(k).value=draft[k];
+for(const k of["occasion","style"])document.querySelectorAll(`[name=${k}]`).forEach(x=>x.checked=x.value==draft[k]);
+$("grange").value=$("guests").value;
+$("grange").oninput=()=>$("guests").value=$("grange").value;$("guests").oninput=()=>$("grange").value=$("guests").value;
+function text(){
+  const v=k=>$(k).value.trim(),d=v("date")&&new Date(v("date")+"T12:00").toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  return ["Hello Mezzaria, I would like a quote.","",
+   ["Event",val("occasion")],["Service",val("style")],["Guests",v("guests")],["Date",d],["Place",v("place")],["Name",v("name")],["Phone",v("phone")],["Menu",(S.base?`based on ${S.base} wedding menu: `:"")+S.p.join(", ")],["Notes",v("notes")]]
+   .filter(x=>!Array.isArray(x)||x[1]).map(x=>Array.isArray(x)?x.join(": "):x).join("\n");
+}
+function missing(){return [[!val("occasion"),"your event","occasion0"],[!val("style"),"how it is served","style0"],[!(+$("guests").value>0),"the number of guests","guests"],[!$("name").value.trim(),"your name","name"],[$("phone").value.replace(/\D/g,"").length<7,"a phone number","phone"]].filter(x=>x[0])}
+function slip(){
+  const t=text();$("msg").textContent=t;
+  $("wa").href="https://wa.me/96100000000?text="+encodeURIComponent(t);
+  $("em").href="mailto:hello@mezzaria.example?subject="+encodeURIComponent("Quote request")+"&body="+encodeURIComponent(t);
+  if($("err").textContent)check();
+  const o={p:S.p,base:S.base,occasion:val("occasion"),style:val("style")};F.forEach(k=>o[k]=$(k).value);
+  try{localStorage.setItem(KEY,JSON.stringify(o))}catch{}
+}
+function check(){const m=missing();$("err").textContent=m.length?"Please add "+m.map(x=>x[1]).join(", ").replace(/, ([^,]*)$/," and $1")+".":"";return m}
+for(const i of["wa","em"]){$(i).target=i=="wa"?"_blank":"";$(i).rel="noopener";$(i).onclick=e=>{const m=check();if(m.length){e.preventDefault();$(m[0][2]).focus()}}}
+$("copy").onclick=async()=>{let ok=true;try{await navigator.clipboard.writeText(text())}catch{ok=false;getSelection().selectAllChildren($("msg"))}$("copy").textContent=ok?"Copied":"Text selected, press copy";setTimeout(()=>$("copy").textContent="Copy the text",2200)};
+$("form").addEventListener("input",slip);$("form").onsubmit=e=>e.preventDefault();
+
+function sync(){
+  document.querySelectorAll(".pl").forEach(b=>b.setAttribute("aria-pressed",S.p.includes(b.dataset.n)));
+  document.querySelectorAll(".dish").forEach(b=>{const on=S.p.includes(b.dataset.n);b.setAttribute("aria-pressed",on);b.lastElementChild.textContent=on?"✓":"+"});
+  table();slip();
+}
+
+/* Header and opening hours (Beirut time) */
+$("burger").onclick=()=>{const o=$("nav").classList.toggle("open");$("burger").setAttribute("aria-expanded",o)};
+$("nav").onclick=()=>{$("nav").classList.remove("open");$("burger").setAttribute("aria-expanded",false)};
+const pt=Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Beirut",weekday:"short",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(now).map(x=>[x.type,x.value]));
+const m=pt.hour*60+ +pt.minute,day=pt.weekday,end=day=="Sat"?1020:1170;
+$("hrs").rows[day=="Sun"?2:day=="Sat"?1:0].className="now";
+$("open").textContent=day=="Sun"?"Sundays by appointment":m<540?"Opens today at 9:00":m<end?`Open today until ${day=="Sat"?"17:00":"19:30"}`:`Closed now, ${day=="Sat"?"Sundays by appointment":day=="Fri"?"open Saturday at 9:00":"open tomorrow at 9:00"}`;
+
+const lic=l=>l=="CC0"?"https://creativecommons.org/publicdomain/zero/1.0/":l[0]=="P"?"":"https://creativecommons.org/licenses/"+l.slice(3).toLowerCase().replace(" ","/")+"/";
+$("clist").innerHTML=CREDITS.map(([n,a,l,f])=>`<li><a href="https://commons.wikimedia.org/wiki/File:${f}" target="_blank" rel="noopener">${esc(n)}</a>, ${esc(a)}, ${lic(l)?`<a href="${lic(l)}" target="_blank" rel="noopener">${l}</a>`:l}</li>`).join("");
+const cred=()=>{if(location.hash=="#credits")$("credits").open=true};addEventListener("hashchange",cred);cred();
+
+wed();list();sync();
+}
+</script>
+<!-- PREVIEW: calls, messages, emails and bookings are switched off. The business is made up, so keep this block -->
+<style>
+.preview-off{position:fixed;left:50%;bottom:76px;z-index:99;transform:translateX(-50%);width:max-content;max-width:min(440px,calc(100vw - 32px));padding:14px 18px;border:1px solid #fff;border-radius:8px;background:#111;color:#fff;font-size:16px;font-weight:500;line-height:1.4;text-align:center}
+.preview-off:empty{display:none}
+</style>
+<div class="preview-off" role="status"></div>
+<script>
+{
+const note=document.querySelector('.preview-off');let timer;
+const stop=e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||!/^(tel:|mailto:|sms:|https:\/\/(wa\.me|(www\.)?vezeeta\.com)\/)/.test(a.href))return;
+  e.preventDefault();
+  note.textContent=document.documentElement.lang==='ar'?'هذه معاينة للتصميم. زر التواصل متوقف حالياً.':'This is a design preview. Contact buttons are switched off.';
+  clearTimeout(timer);timer=setTimeout(()=>note.textContent='',5000);
+};
+addEventListener('click',stop);addEventListener('auxclick',stop);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arzelle Dental Clinic, sample design</title>
+<meta name="description" content="Sample website design for a made-up dental clinic.">
+<!-- Sample design for a made-up business: keep search engines away -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--black:#010704;--deep:#07130e;--pine:#0a3b2b;--line:#ffffff1f;--mist:#e8f1ed;--soft:#a1b8b2;--mint:#08df9c;--aqua:#2fd6e6;--grad:linear-gradient(100deg,var(--aqua),var(--mint))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--black);color:var(--mist);font:400 16px/1.55 Onest,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-weight:400;line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}
+h3{font-size:22px;font-weight:500;line-height:1.2;letter-spacing:-.01em}
+a{color:inherit}
+.band{padding:clamp(56px,8vw,112px) max(16px,calc(50vw - 620px))}
+@media(max-width:1300px){.band{padding-inline:max(16px,4vw)}}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:7px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid #ffffff4d;transition:background .2s,border-color .2s}
+.btn:hover{border-color:var(--mint);background:#08df9c1a}
+.btn.go{background:var(--grad);color:#01140d;border:0}.btn.go:hover{filter:brightness(1.1)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:var(--mist);color:#0b2a1f;font-size:14px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(16px,calc(50vw - 620px));background:#010704e6;border-bottom:1px solid var(--line)}
+@media(max-width:1300px){header{padding-inline:max(16px,4vw)}}
+.brand{font-size:19px;font-weight:600;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+nav{display:flex;border:1px solid var(--line);border-radius:7px}
+nav a{padding:11px 18px;font-size:14px;text-decoration:none}nav a+a{border-left:1px solid var(--line)}nav a:hover{color:var(--mint)}
+@media(max-width:760px){header{flex-wrap:wrap;gap:10px}nav{order:3;width:100%}nav a{flex:1;text-align:center;padding:12px 4px}html{scroll-padding-top:136px}}
+</style>
+<div class="note" role="region" aria-label="About this preview">Sample design. Arzelle Dental Clinic is a made-up business.</div>
+<header>
+  <a class="brand" href="#top">Arzelle Dental</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#treatments">Treatments</a><a href="#visit">Your visit</a></nav>
+  <a class="btn go" href="tel:+96100000000">Book a visit</a>
+</header>
+
+<style>
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(32px,4vw,56px);
+ background:linear-gradient(#ffffff0b 1px,transparent 1px) 0 0/100% 96px,linear-gradient(90deg,#ffffff0b 1px,transparent 1px) 50% 0/96px 100%,radial-gradient(46% 62% at 76% 48%,#0b7a57 0,#07402f 45%,transparent 100%),var(--black)}
+.hero h1{font-size:clamp(38px,5.4vw,66px)}
+.hero h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{margin:22px 0 28px;max-width:44ch;font-size:18px;color:#cfe0d9}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.mouth{position:relative;max-width:520px;margin:auto}
+.mouth svg{display:block;width:100%;height:auto}
+.t path{transition:fill .35s,stroke .35s}
+.t .b{fill:#04150f99;stroke:#bfe9d866;stroke-width:1.3}.t .g{fill:none;stroke:#bfe9d84d;stroke-width:1.2;stroke-linecap:round}
+.t.on .b{fill:url(#lit);stroke:#b8ffe6}.t.on .g{stroke:#02352599}
+.xtra{fill:none;stroke:#e8f1ed;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.say{position:absolute;inset:0;margin:auto;width:52%;height:max-content;text-align:center}
+.say b{display:block;font-size:clamp(17px,2vw,22px);font-weight:500;line-height:1.15}
+.say p{margin-top:7px;font-size:14px;line-height:1.4;color:#cfe0d9}
+.pick{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.pick button{min-height:44px;padding:0 16px;font:500 14px Onest,"Segoe UI",sans-serif;color:var(--mist);background:#03100bb3;border:1px solid #ffffff38;border-radius:5px;transform:skewX(-12deg);cursor:pointer}
+.pick button span{display:block;transform:skewX(12deg)}
+.pick button:hover{border-color:var(--mint)}
+.pick button[aria-pressed=true]{background:#08df9c33;border-color:var(--mint)}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}.say p{font-size:13px}}
+</style>
+<main id="top">
+<section class="band hero">
+  <div>
+    <h1>Every kind of <span>dental care</span>, in one clinic in Jounieh</h1>
+    <p class="lead">The clinic treats children, adults and older patients, from routine examinations to implants, orthodontics and smile design.</p>
+    <div class="acts"><a class="btn go" href="tel:+96100000000">Book a visit</a><a class="btn" href="#treatments">See treatments</a></div>
+  </div>
+  <div>
+    <div class="mouth">
+      <svg id="arch" viewBox="0 0 520 610" role="img" aria-label="Chart of the upper and lower teeth. The chosen treatment lights up the teeth it usually involves."><defs><linearGradient id="lit" gradientUnits="userSpaceOnUse" x1="-30" y1="-30" x2="30" y2="30"><stop stop-color="#5fe9f0"/><stop offset="1" stop-color="#08df9c"/></linearGradient></defs></svg>
+      <div class="say" aria-live="polite"><b id="sayT"></b><p id="sayP"></p></div>
+    </div>
+    <div class="pick" id="pick" role="group" aria-label="Choose a treatment"></div>
+  </div>
+</section>
+
+<style>
+.about{background:var(--deep)}
+.bento{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:linear-gradient(120deg,#0a3b2b,#07130e 55%)}
+.bento>div{padding:clamp(20px,2.6vw,34px);border-left:1px solid var(--line)}
+.bento .main{grid-row:span 2;border-left:0;display:flex;flex-direction:column;gap:20px}
+.bento .main p{color:#cfe0d9;max-width:46ch}.bento .main .btn{margin-top:auto;align-self:flex-start}
+.fact{display:flex;flex-direction:column;justify-content:flex-end;min-height:210px}
+.fact:nth-child(n+4){border-top:1px solid var(--line)}
+.fact strong{font-size:clamp(32px,3.6vw,46px);font-weight:300;line-height:1.05;letter-spacing:-.03em}
+.fact p{margin-top:8px;font-size:15px;color:var(--soft)}
+@media(max-width:860px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.bento .main{grid-column:1/-1;grid-row:auto}.fact{min-height:150px;border-top:1px solid var(--line)}.fact:nth-child(even){border-left:0}}
+</style>
+<section class="band about" id="about">
+  <div class="bento">
+    <div class="main">
+      <h2>A clinic that explains before it treats</h2>
+      <p>Every visit starts with an examination and a plain explanation of what was found, what can be done and what can wait.</p>
+      <p>This is sample text. A finished site would introduce the dentists here, with their training and main fields.</p>
+      <a class="btn" href="#visit">Plan your visit</a>
+    </div>
+    <div class="fact"><strong>12 fields</strong><p>of dentistry under one roof</p></div>
+    <div class="fact"><strong>Every age</strong><p>from baby teeth to dentures</p></div>
+    <div class="fact"><strong>3 steps</strong><p>from booking to your first examination</p></div>
+    <div class="fact"><strong>Jounieh</strong><p>in the center of town</p></div>
+  </div>
+</section>
+
+<style>
+.treat{background:var(--mist);color:#07231a}
+.treat h2{max-width:16ch;margin-bottom:clamp(28px,4vw,52px)}
+.groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.groups article{background:#fff;border-radius:10px;padding:clamp(20px,2.6vw,34px)}
+.groups article:first-child,.groups article:last-child{background:#0a3b2b;color:var(--mist)}
+.groups h3{font-size:clamp(24px,2.5vw,30px);font-weight:400;margin-bottom:22px}
+.groups li{padding:14px 0;border-top:1px solid #07231a24}
+.groups article:first-child li,.groups article:last-child li{border-color:#ffffff2e}
+.groups b{font-weight:600}.groups li p{font-size:15px;opacity:.85}
+@media(max-width:700px){.groups{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band treat" id="treatments">
+  <h2>Twelve fields of dentistry</h2>
+  <div class="groups" id="groups"></div>
+</section>
+
+<style>
+.visit{background:radial-gradient(60% 90% at 20% 100%,#0a6e4e,transparent),var(--black)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:clamp(28px,4vw,52px) 22px}
+.steps li{border:1px solid #ffffff3d;background:#04150fb3;transform:skewX(-9deg);border-radius:6px}
+.steps li>div{transform:skewX(9deg);padding:30px clamp(24px,3vw,40px)}
+.steps li:first-child{background:linear-gradient(100deg,#0d6f70,#0a7f5b);border-color:var(--mint)}
+.steps p{margin-top:8px;color:#d5e5de;font-size:15px}
+.place{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:24px;border-top:1px solid var(--line);padding-top:28px}
+.place strong{display:block;font-size:clamp(24px,3vw,36px);font-weight:400;letter-spacing:-.02em;line-height:1.15}
+.place p{color:var(--soft);margin-bottom:6px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr);margin-inline:0}.steps li,.steps li>div{transform:none}.steps li>div{padding:22px}}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding:26px max(16px,4vw);font-size:14px;color:var(--soft);border-top:1px solid var(--line);background:var(--black)}
+</style>
+<section class="band visit" id="visit">
+  <h2>From booking to the dental chair</h2>
+  <ol class="steps">
+    <li><div><h3>Book a visit</h3><p>Call the clinic or ask for a time that suits you.</p></div></li>
+    <li><div><h3>Get the details</h3><p>You receive the address, the time and what to bring with you.</p></div></li>
+    <li><div><h3>Come for an examination</h3><p>Your first appointment is an examination and a talk about the results.</p></div></li>
+  </ol>
+  <div class="place">
+    <div><p>The clinic</p><strong>Jounieh, Lebanon</strong></div>
+    <div class="acts"><a class="btn go" href="tel:+96100000000">Book a visit</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Jounieh+Lebanon" target="_blank" rel="noopener">Find the area on Google Maps</a></div>
+  </div>
+</section>
+</main>
+<footer><span>Arzelle Dental Clinic, Jounieh</span><span>Sample design by Amer Raya</span></footer>
+
+<script>
+{
+/* ---------- Content: edit the text here ---------- */
+const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+// Teeth are named by quadrant (ul, ur, ll, lr) and position 1 (front) to 8 (wisdom tooth).
+const all=(ps,qs=['ul','ur','ll','lr'])=>qs.flatMap(q=>ps.map(p=>q+p));
+const picks=[
+ {n:'Implantology',p:'An implant replaces the root of a missing tooth and carries a new crown.',t:['ll6'],x:'implant'},
+ {n:'Orthodontics',p:'Braces or aligners move teeth gradually into line.',t:all(range(1,6)),x:'wire'},
+ {n:'Cosmetic',p:'Smile design works on the upper teeth that show when you smile.',t:all(range(1,5),['ul','ur'])},
+ {n:'Endodontics',p:'Root canal treatment cleans inside a tooth so that it can be kept.',t:['ur6'],x:'canal'},
+ {n:'Prosthodontics',p:'A bridge fills a gap by resting on the teeth beside it.',t:['lr4','lr5','lr6']},
+ {n:'Pediatric',p:'Children have 20 baby teeth, five in each quarter of the mouth.',t:all(range(1,5))},
+ {n:'Oral surgery',p:'Wisdom teeth sit at the very back and sometimes need to be removed.',t:all([8])}
+];
+const groups=[
+ ['Replace and repair',[['Implantology','Implants that stand in for missing tooth roots.'],['Prosthodontics','Crowns, bridges and dentures.'],['Oral and maxillofacial surgery','Surgery of the mouth, teeth and jaws.']]],
+ ['Straighten and brighten',[['Orthodontics','Correcting crooked teeth and the bite.'],['Cosmetic dentistry','Improving the look of the smile, including Hollywood smile design.']]],
+ ['Find and protect',[['General dentistry','Examinations and everyday dental care.'],['Oral radiology','X-ray imaging to see what the eye cannot.'],['Endodontics','Treatment inside the tooth, such as root canals.'],['Periodontics','Care of the gums and the bone that hold teeth.']]],
+ ['Every age',[['Pediatric dentistry','Care for baby teeth and growing mouths.'],['Adult dentistry','Ongoing care for permanent teeth.'],['Elder dentistry','Care suited to the needs of older patients.']]]
+];
+/* ---------- Page ---------- */
+const $=i=>document.getElementById(i);
+$('groups').innerHTML=groups.map(([h,l])=>`<article><h3>${h}</h3><ul>${l.map(([b,p])=>`<li><b>${b}</b><p>${p}</p></li>`).join('')}</ul></article>`).join('');
+
+// Teeth: widths and depths in mm, laid along half an ellipse for each jaw.
+const W={u:[8.5,6.6,7.6,7,6.8,10.2,9.6,8.6],l:[5.6,6,7,7.1,7.2,11,10.4,10]},D={u:[6.6,6,8,9,9,11,11,10],l:[5.8,6,7.6,8,8.4,10.4,10.2,9.6]};
+const A=196,B=224,CX=260,pos={};
+const pt=a=>[A*Math.sin(a),B*Math.cos(a)];      // a=0 at the front, PI/2 at the back
+const N=900,arc=[0];for(let i=1;i<=N;i++){const p=pt(i/N*Math.PI/2),q=pt((i-1)/N*Math.PI/2);arc.push(arc[i-1]+Math.hypot(p[0]-q[0],p[1]-q[1]))}
+const at=s=>arc.findIndex(v=>v>=s)/N*Math.PI/2;
+const shape=(w,d,k)=>{let s='';for(let i=0;i<56;i++){const a=i/56*2*Math.PI,c=Math.cos(a),n=Math.sin(a),e=k>5?3.6:k>3?2.6:2.4,
+  r=(1/((Math.abs(c)**e+Math.abs(n)**e)**(1/e)))*(k>5?1-.05*Math.cos(4*a):1);s+=(i?'L':'M')+(c*r*w/2).toFixed(1)+' '+(n*r*d/2).toFixed(1)}return s+'Z'};
+const groove=(w,d,k)=>k>5?`M${-w*.28} 0Q0 ${d*.08} ${w*.28} 0M${-w*.08} ${-d*.27}Q${w*.03} 0 ${-w*.05} ${d*.27}`:k>3?`M${-w*.24} 0Q0 ${d*.1} ${w*.24} 0`:`M${-w*.26} ${d*.12}Q0 ${d*.26} ${w*.26} ${d*.12}`;
+let html='';
+for(const j of['u','l']){
+  const cy=j==='u'?264:346,sy=j==='u'?-1:1,k=arc[N]/W[j].reduce((x,y)=>x+y);let s=0;
+  W[j].forEach((w,i)=>{const mid=(s+w/2)*k,a=at(mid);s+=w;
+    for(const side of['l','r']){const sx=side==='l'?1:-1,[x,y]=pt(a),X=CX+sx*x,Y=cy+sy*y;
+      const tx=A*Math.cos(a)*sx,ty=-B*Math.sin(a)*sy;let r=Math.atan2(ty,tx)*180/Math.PI;
+      const id=j+side+(i+1),ww=w*k*.95,dd=D[j][i]*k;pos[id]={X,Y};
+      html+=`<g class="t" id="${id}" transform="translate(${X.toFixed(1)} ${Y.toFixed(1)}) rotate(${r.toFixed(1)})"><path class="b" d="${shape(ww,dd,i+1)}"/><path class="g" d="${groove(ww,dd,i+1)}"/></g>`}
+  });
+}
+$('arch').insertAdjacentHTML('beforeend',html+'<g id="xtra"></g>');
+const extras={
+ implant:()=>{const{X,Y}=pos.ll6;return `<circle class="xtra" cx="${X}" cy="${Y}" r="13" style="stroke:#02251a"/><path class="xtra" style="stroke:#02251a" d="M${X-5} ${Y-3}V${Y+3}L${X} ${Y+6}L${X+5} ${Y+3}V${Y-3}L${X} ${Y-6}Z"/>`},
+ canal:()=>{const{X,Y}=pos.ur6;return [[-8,-7],[8,-6],[0,9]].map(([a,b])=>`<circle cx="${X+a}" cy="${Y+b}" r="4" fill="#02251a"/>`).join('')},
+ wire:()=>['u','l'].map(j=>{const ids=[...range(1,6).reverse().map(n=>j+'r'+n),...range(1,6).map(n=>j+'l'+n)];
+   return `<path class="xtra" style="stroke:#02251a;stroke-width:2.5" d="M${ids.map(i=>pos[i].X.toFixed(1)+' '+pos[i].Y.toFixed(1)).join('L')}"/>`+ids.map(i=>`<rect x="${pos[i].X-4.5}" y="${pos[i].Y-4.5}" width="9" height="9" rx="2" fill="#02251a"/>`).join('')}).join('')
+};
+$('pick').innerHTML=picks.map((p,i)=>`<button type="button" id="pick${i}" aria-pressed="false"><span>${p.n}</span></button>`).join('');
+const show=i=>{const p=picks[i];
+  document.querySelectorAll('.t').forEach(g=>g.classList.toggle('on',p.t.includes(g.id)));
+  $('xtra').innerHTML=p.x?extras[p.x]():'';$('sayT').textContent=p.n;$('sayP').textContent=p.p;
+  picks.forEach((_,k)=>$('pick'+k).setAttribute('aria-pressed',k===i));
+};
+picks.forEach((_,i)=>$('pick'+i).addEventListener('click',()=>show(i)));
+show(2);
+}
+</script>
+<!-- PREVIEW: calls, messages, emails and bookings are switched off. The business is made up, so keep this block -->
+<style>
+.preview-off{position:fixed;left:50%;bottom:76px;z-index:99;transform:translateX(-50%);width:max-content;max-width:min(440px,calc(100vw - 32px));padding:14px 18px;border:1px solid #fff;border-radius:8px;background:#111;color:#fff;font-size:16px;font-weight:500;line-height:1.4;text-align:center}
+.preview-off:empty{display:none}
+</style>
+<div class="preview-off" role="status"></div>
+<script>
+{
+const note=document.querySelector('.preview-off');let timer;
+const stop=e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||!/^(tel:|mailto:|sms:|https:\/\/(wa\.me|(www\.)?vezeeta\.com)\/)/.test(a.href))return;
+  e.preventDefault();
+  note.textContent=document.documentElement.lang==='ar'?'هذه معاينة للتصميم. زر التواصل متوقف حالياً.':'This is a design preview. Contact buttons are switched off.';
+  clearTimeout(timer);timer=setTimeout(()=>note.textContent='',5000);
+};
+addEventListener('click',stop);addEventListener('auxclick',stop);
+}
+</script>
+</body>
+</html>

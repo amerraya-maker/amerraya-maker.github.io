@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velmira Beauty, sample design</title>
+<meta name="description" content="Sample website design for a made-up beauty salon.">
+<!-- Sample design for a made-up business: keep search engines away -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Urbanist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Brand tokens. --a (accent), --a2 (gradient end), --glow and --on change with the nail finish picked in the hero */
+:root{color-scheme:dark;--bg:#0b1013;--bg2:#121a1e;--line:#27333a;--ink:#f3f1ef;--dim:#adb8bd;--a:#ff5670;--a2:#ff9a8f;--glow:#8d1230;--on:#22040b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Urbanist,Figtree,sans-serif;font-weight:500;line-height:1.05;letter-spacing:-.015em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,50px)}
+h3{font-size:28px}
+p{margin:0;max-width:62ch}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.dim{color:var(--dim)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;border:1px solid #46555d;background:none;text-decoration:none;font-weight:600;cursor:pointer;transition:border-color .2s,filter .2s}
+.btn:hover{border-color:var(--a)}
+.btn.main{background:linear-gradient(100deg,var(--a),var(--a2));color:var(--on);border:0}
+.btn.main:hover{filter:brightness(1.1)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ───────── Header ───────── -->
+<style>
+.concept{max-width:none;background:var(--ink);color:#141b1f;font-size:14px;text-align:center;padding:8px 16px}
+header{position:sticky;top:0;z-index:9;background:#0b1013ee;border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font:500 27px/1 Urbanist,sans-serif;letter-spacing:.17em;text-decoration:none}
+nav{display:flex;border:1px solid var(--line);border-radius:8px;background:var(--bg2)}
+nav a{padding:11px 18px;text-decoration:none;font-size:15px;color:var(--dim)}
+nav a+a{border-left:1px solid var(--line)}
+nav a:hover{color:var(--ink)}
+header .btn{min-height:44px;padding:0 18px;font-size:15px}
+@media(max-width:760px){
+  header .in{flex-wrap:wrap;gap:10px}
+  nav{order:3;width:100%}
+  nav a{flex:1;text-align:center;padding:11px 4px}
+  html{scroll-padding-top:136px}
+}
+</style>
+<!-- Concept label: remove this line only once the salon has approved the site -->
+<div class="concept" role="region" aria-label="About this preview">Sample design. Velmira Beauty is a made-up business.</div>
+<header><div class="in">
+  <!-- Swap this text for the salon's own logo file -->
+  <a class="logo" href="#top" aria-label="Velmira Beauty, back to top">VELMIRA</a>
+  <nav aria-label="Main"><a href="#services">Services</a><a href="#book">Book</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
+  <a class="btn main" href="#book">Book a visit</a>
+</div></header>
+
+<main id="top">
+
+<!-- ───────── Hero ───────── -->
+<style>
+.hero{position:relative;overflow:hidden;padding:0 max(5vw,16px);isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(56% 85% at 74% 62%,var(--glow),transparent 76%);transition:background .4s}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.55;background:
+  linear-gradient(90deg,#ffffff14 1px,transparent 1px) 0 0/104px 104px,
+  linear-gradient(#ffffff14 1px,transparent 1px) 0 0/104px 104px;
+  -webkit-mask:radial-gradient(80% 95% at 70% 50%,#000,transparent);mask:radial-gradient(80% 95% at 70% 50%,#000,transparent)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px;min-height:min(700px,calc(100svh - 70px));align-items:center}
+.hero h1{font-size:clamp(42px,6vw,76px)}
+.hero p{font-size:19px;margin:22px 0 28px;max-width:38ch;color:#d5dcdf}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+#open{display:block;margin-top:26px;font-size:15px;color:var(--dim)}
+.show{align-self:end;position:relative}
+.hand{display:flex;align-items:flex-end;justify-content:center;height:clamp(330px,54vw,600px);max-height:74svh}
+.hand button{flex:0 1 142px;height:var(--h);padding:0;margin:0 -3px;border:0;background:none;cursor:pointer;transform:rotate(var(--r));transform-origin:50% 130%;transition:translate .3s}
+.hand button:hover{translate:0 -8px}
+.hand button[aria-pressed=true]{translate:0 -20px}
+.hand button:focus-visible{outline-offset:-4px;border-radius:60px}
+.hand svg{display:block;width:100%;height:100%;overflow:visible}
+.tag{position:absolute;left:50%;bottom:22px;translate:-50% 0;white-space:nowrap;background:#0b1013e8;border:1px solid var(--a);border-radius:8px;padding:9px 16px;font-size:15px}
+@media(max-width:760px){
+  .hero .in{grid-template-columns:minmax(0,1fr);padding-top:44px;gap:16px}
+  .hand{height:350px}
+  .hand button{flex-basis:92px}
+}
+</style>
+<section class="hero"><div class="in">
+  <div>
+    <h1>Look like yourself, on your best day</h1>
+    <p>Nails, hair, lashes, skin care, laser and waxing, all in one salon in Hamra, Beirut.</p>
+    <div class="row"><a class="btn main" href="#book">Book a visit</a><a class="btn" href="#services">See services</a></div>
+    <span id="open">Monday to Saturday, 10 am to 7 pm</span>
+  </div>
+  <div class="show">
+    <div class="hand" id="hand" role="group" aria-label="Pick a nail finish to recolour the page"></div>
+    <div class="tag" id="tag" aria-live="polite">Red French tip</div>
+  </div>
+</div></section>
+
+<!-- ───────── Services ───────── -->
+<style>
+.services{background:var(--bg2)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
+.head p{max-width:44ch}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:0 18px;margin-bottom:28px}
+.tabs button{min-height:68px;padding:4px;border:1px solid #3a4951;margin-left:-1px;background:none;transform:skewX(-14deg);cursor:pointer;font-weight:500;transition:background .25s}
+.tabs button span{display:block;transform:skewX(14deg)}
+.tabs button:hover{background:#ffffff0d}
+.tabs button[aria-selected=true]{background:linear-gradient(120deg,var(--glow),transparent 130%);border-color:var(--a);z-index:1}
+.panel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg)}
+.art{background:radial-gradient(closest-side,var(--glow),transparent);min-height:320px;display:grid;place-items:center}
+.art svg{width:100%;height:100%;max-height:470px;display:block}
+.info{padding:clamp(22px,3.4vw,44px)}
+.info p{margin:14px 0 22px}
+.pick{display:flex;align-items:center;gap:14px;min-height:54px;border-top:1px solid var(--line);cursor:pointer}
+.pick:hover{color:var(--a2)}
+input[type=checkbox]{appearance:none;flex:none;width:24px;height:24px;margin:0;border:1.5px solid #6b7b83;border-radius:6px;display:grid;place-items:center;cursor:pointer}
+input[type=checkbox]:checked{background:var(--a);border-color:var(--a)}
+input[type=checkbox]:checked::after{content:"";width:6px;height:11px;border:solid var(--on);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.note{font-size:14px;color:var(--dim);margin-top:18px}
+@media(max-width:760px){
+  .tabs{grid-template-columns:repeat(3,minmax(0,1fr));padding:0 10px;font-size:15px}
+  .tabs button{min-height:54px;margin-top:-1px;transform:skewX(-8deg)}
+  .tabs button span{transform:skewX(8deg)}
+  .panel{grid-template-columns:minmax(0,1fr)}
+  .art{min-height:0;height:270px}
+}
+</style>
+<section class="band services" id="services"><div class="in">
+  <div class="head"><h2>Choose what you’re coming for</h2><p class="dim">Tick any treatment and it goes straight into your booking message below.</p></div>
+  <div class="tabs" id="tabs" role="tablist" aria-label="Services"></div>
+  <div class="panel" id="panel" role="tabpanel" aria-live="polite">
+    <div class="art" id="art"></div>
+    <div class="info"><h3 id="sname"></h3><p class="dim" id="stext"></p><div id="picks"></div>
+    <p class="note">Sample treatment names. The salon’s own menu and prices go here.</p></div>
+  </div>
+</div></section>
+
+<!-- ───────── Booking ───────── -->
+<style>
+.book{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.book form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:32px}
+.book label{display:grid;gap:7px;font-size:15px;color:var(--dim)}
+.wide{grid-column:1/-1}
+.book input,.book select{width:100%;min-height:50px;padding:0 14px;font-size:16px;color:var(--ink);background:var(--bg2);border:1px solid #46555d;border-radius:8px}
+#warn{color:var(--a2);font-size:15px;min-height:1.5em}
+.msg{border:1px solid var(--line);border-radius:14px;background:linear-gradient(155deg,var(--glow),var(--bg2) 62%);padding:clamp(20px,3vw,36px)}
+.msg h3{font-size:23px;margin-bottom:18px}
+#text{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--ink);color:#141b1f;border-radius:14px 14px 14px 3px;padding:18px 20px;margin-bottom:20px;min-height:170px}
+.steps{list-style:none;margin:56px 0 0;padding:0 14px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.steps li{border:1px solid #3a4951;margin-left:-1px;transform:skewX(-14deg);padding:22px 26px}
+.steps div{transform:skewX(14deg)}
+.steps b{display:block;font:500 20px/1.2 Urbanist,sans-serif;margin-bottom:5px}
+.steps span{font-size:15px;color:var(--dim);display:block;line-height:1.4}
+.steps li:last-child{border-color:var(--a);background:linear-gradient(120deg,var(--glow),transparent 130%)}
+@media(max-width:860px){
+  .book{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr));padding:0 8px}
+  .steps li{padding:16px;margin-top:-1px;transform:skewX(-5deg)}
+  .steps div{transform:skewX(5deg)}
+}
+</style>
+<section class="band" id="book"><div class="in">
+  <div class="book">
+    <div><h2>Book in one message</h2>
+      <form id="form">
+        <label class="wide">Your name<input id="name" autocomplete="name" placeholder="Name"></label>
+        <label>Day<input id="day" type="date"></label>
+        <label>Time<select id="time"></select></label>
+        <div class="wide" id="warn" role="status"></div>
+      </form>
+    </div>
+    <div class="msg"><h3>Your message to Velmira</h3>
+      <div id="text"></div>
+      <div class="row"><a class="btn main" id="send" target="_blank" rel="noopener" href="https://wa.me/96100000000">Open in WhatsApp</a><button class="btn" id="copy" type="button">Copy text</button></div>
+    </div>
+  </div>
+  <ol class="steps">
+    <li><div><b>Choose</b><span>Tick your treatments</span></div></li>
+    <li><div><b>Send</b><span>Your message is written for you</span></div></li>
+    <li><div><b>Confirm</b><span>The salon replies with your slot</span></div></li>
+    <li><div><b>Come in</b><span>See you in Hamra</span></div></li>
+  </ol>
+</div></section>
+
+<!-- ───────── Reviews ───────── -->
+<style>
+.reviews{background:linear-gradient(105deg,var(--a),var(--a2));color:var(--on)}
+.reviews .in{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px clamp(32px,7vw,110px);align-items:center}
+.score{font:500 clamp(100px,17vw,210px)/.8 Urbanist,sans-serif;letter-spacing:-.05em}
+.reviews small{display:block;font-size:17px;font-weight:500;margin-top:24px}
+blockquote{margin:0;font:500 clamp(28px,3.8vw,46px)/1.12 Urbanist,sans-serif;text-wrap:balance}
+.reviews p{margin-top:20px;font-weight:500}
+.reviews a{font-weight:600}
+@media(max-width:700px){.reviews .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band reviews" id="reviews"><div class="in">
+  <div><h2 class="score">4.8</h2><small>sample rating</small></div>
+  <div><blockquote>“A favourite client review goes here.”</blockquote>
+    <p>Sample text. A finished site would show the salon’s own rating and a review the client agreed to share.</p></div>
+</div></section>
+
+<!-- ───────── Visit ───────── -->
+<style>
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(36px,7vw,100px)}
+.visit dl{margin:28px 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 24px}
+.visit dt,.visit dd{margin:0;padding:14px 0;border-top:1px solid var(--line)}
+.visit dt{color:var(--dim)}
+.visit dd{overflow-wrap:anywhere}
+.day{display:grid;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:12px;min-height:44px;color:var(--dim)}
+.track{height:30px;border-radius:5px;background:var(--bg2);position:relative}
+.track i{position:absolute;left:16.7%;width:75%;top:0;bottom:0;border-radius:5px;background:#33434b;color:var(--ink);font-style:normal;font-size:14px;display:grid;place-items:center}
+.day.now{color:var(--ink);font-weight:600}
+.day.now i{background:linear-gradient(100deg,var(--a),var(--a2));color:var(--on)}
+.shut{padding-left:14px;font-size:14px;line-height:30px}
+footer{border-top:1px solid var(--line);padding:28px max(5vw,16px);font-size:14px;color:var(--dim)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 30px}
+@media(max-width:760px){.visit{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="visit"><div class="in visit">
+  <div><h2>Find us in Hamra</h2>
+    <dl>
+      <dt>Phone</dt><dd><a href="tel:+96100000000">+961 00 000 000</a></dd>
+      <dt>Email</dt><dd><a href="mailto:hello@velmira.example">hello@velmira.example</a></dd>
+      <dt>Instagram</dt><dd>@velmira.example</dd>
+      <dt>Area</dt><dd>Hamra, Beirut, Lebanon</dd>
+    </dl>
+    <a class="btn main" href="https://www.google.com/maps/search/?api=1&query=Hamra+Beirut+Lebanon" target="_blank" rel="noopener">Find the area</a>
+  </div>
+  <div><h3 style="margin-bottom:22px">Opening hours</h3><div id="hours"></div><p class="note">Holiday hours can differ, so message before you come.</p></div>
+</div></section>
+</main>
+
+<footer><div class="in"><span>Velmira Beauty, Hamra, Beirut</span><span>Sample design by Amer Raya</span></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const PHONE='96100000000';
+
+/* ── Hero: four fingers, four finishes. Each finish recolours the page. ── */
+const NAIL='M28 150C26 90 38 14 60 10C82 14 94 90 92 150C92 178 78 188 60 188C42 188 28 178 28 150Z';
+const TIP='M0 0H120V104Q60 44 0 104Z';
+const dots=[[60,34],[48,62],[72,66],[58,92],[40,104],[80,106],[62,124],[42,144],[78,148],[60,168]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="4.6" fill="#4a1626"/>`).join('');
+const FIN=[
+ {n:'Rose with dots',h:'82%',r:'-7deg',base:'#f3b9c6',top:dots,c:['#ffa3ba','#ffd0c9','#7c3049','#2b0a14']},
+ {n:'Red French tip',h:'97%',r:'-2deg',base:'#f6c9cc',top:`<path d="${TIP}" fill="#c8102e"/>`,c:['#ff5670','#ff9a8f','#8d1230','#22040b']},
+ {n:'White tip, gold line',h:'92%',r:'3deg',base:'#f3cfc8',top:`<path d="${TIP}" fill="#fffaf4"/><path d="M0 104Q60 44 120 104" fill="none" stroke="#c9963f" stroke-width="6"/>`,c:['#f0cf98','#fff0db','#6d4a2c','#251603']},
+ {n:'Black gloss',h:'74%',r:'8deg',base:'#101518',top:'',c:['#c3d3da','#f2f6f7','#3a5563','#0b1317']}
+];
+$('hand').innerHTML=FIN.map((f,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===1}" aria-label="${f.n}" style="--h:${f.h};--r:${f.r}">
+<svg viewBox="0 0 120 470" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><defs>
+<linearGradient id="s${i}"><stop offset="0" stop-color="#e9b597"/><stop offset=".55" stop-color="#d69a7c"/><stop offset="1" stop-color="#96583f"/></linearGradient>
+<linearGradient id="v${i}" x2="0" y2="1"><stop offset=".5" stop-color="#0b1013" stop-opacity="0"/><stop offset="1" stop-color="#0b1013" stop-opacity=".8"/></linearGradient>
+<linearGradient id="d${i}"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".32"/></linearGradient>
+<clipPath id="n${i}"><path d="${NAIL}"/></clipPath></defs>
+<path d="M6 700V160C6 100 26 72 60 72C94 72 114 100 114 160V700Z" fill="url(#s${i})"/>
+<path d="M24 318Q60 334 96 318M28 334Q60 348 92 334M34 304Q60 314 86 304" fill="none" stroke="#8d533c" stroke-width="2.4" stroke-linecap="round" opacity=".55"/>
+<path d="M22 152C22 186 40 200 60 200C80 200 98 186 98 152" fill="none" stroke="#8d533c" stroke-width="5" opacity=".4"/>
+<g clip-path="url(#n${i})"><rect width="120" height="200" fill="${f.base}"/>${f.top}<rect width="120" height="200" fill="url(#d${i})"/>
+<path d="M42 142C40 96 46 52 55 32C51 70 50 108 52 144Q47 152 42 142Z" fill="#fff" opacity=".62"/></g>
+<path d="M6 700V160C6 100 26 72 60 72C94 72 114 100 114 160V700Z" fill="url(#v${i})" pointer-events="none"/>
+</svg></button>`).join('');
+$('hand').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const f=FIN[b.dataset.i];
+  for(const x of $('hand').children)x.setAttribute('aria-pressed',x===b);
+  ['--a','--a2','--glow','--on'].forEach((k,i)=>document.documentElement.style.setProperty(k,f.c[i]));
+  $('tag').textContent=f.n;
+};
+
+/* ── Service illustrations, drawn in code so they follow the accent colour ── */
+const svg=s=>`<svg viewBox="0 0 480 420" aria-hidden="true">${s}</svg>`;
+const range=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const ART={
+ nails:()=>svg(`<defs><clipPath id="wn"><path d="${NAIL}"/></clipPath></defs>`+range(10,i=>{
+   const c=['#c8102e','#f3b9c6','#101518','#fffaf4','#8d1230','#e9b597','#c9963f','#f6c9cc','#5b2036','#ff8a80'][i];
+   return `<g transform="rotate(${i*36} 240 210) translate(204 18) scale(.6)"><path d="${NAIL}" fill="${c}" stroke="#ffffff55" stroke-width="2"/><path d="M42 142C40 96 46 52 55 32C51 70 50 108 52 144Q47 152 42 142Z" fill="#fff" opacity=".5"/></g>`})
+   +`<circle cx="240" cy="210" r="52" fill="#0b1013" stroke="var(--a)" stroke-width="2"/><circle cx="240" cy="210" r="9" fill="var(--a)"/>`),
+ hair:()=>svg(range(46,i=>{
+   const x=112+i*5.6,o=(i-23)*1.7,c=['#4b2a1e','#6e4029','#94603c','#c08a58','#7d4b30'][i*7%5];
+   return `<path d="M${200+i*1.8} -10C${x-10} 90 ${x+34+o} 150 ${x-6+o} 220S${x+44+o} 320 ${x+o*1.6} ${378+i*13%36}" fill="none" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`})
+   +range(9,i=>`<path d="M${208+i*8} -10C${128+i*26} 90 ${166+i*27} 150 ${126+i*30} 220S${178+i*31} 320 ${120+i*33} 372" fill="none" stroke="#f0c896" stroke-width="1.6" opacity=".75"/>`)),
+ lashes:()=>svg(`<path d="M92 118C160 56 292 44 392 104C300 78 176 84 92 118Z" fill="#6e4029"/>
+   <path d="M80 214C150 292 330 292 400 214" fill="none" stroke="var(--ink)" stroke-width="7" stroke-linecap="round"/>
+   <path d="M96 190C166 140 314 140 384 190" fill="none" stroke="var(--a2)" stroke-width="2.5" opacity=".7"/>`
+   +range(25,i=>{const t=.03+i/24*.94,u=1-t,x=u*u*u*80+3*u*u*t*150+3*u*t*t*330+t*t*t*400,y=214*(u*u*u+t*t*t)+292*3*u*t,l=52+34*Math.sin(t*3)+(i%2)*14,k=(t-.5)*86;
+   return `<path d="M${x} ${y}Q${x+k*.35} ${y+l*.75} ${x+k} ${y+l}" fill="none" stroke="var(--ink)" stroke-width="3.6" stroke-linecap="round"/>`})),
+ skin:()=>svg(`<ellipse cx="240" cy="358" rx="150" ry="16" fill="#000" opacity=".45"/>
+   <path d="M118 214H362V312Q362 354 320 354H160Q118 354 118 312Z" fill="#f3e9e4"/><path d="M290 214H362V312Q362 354 320 354H270Q300 330 290 214Z" fill="#c9b4ac"/>
+   <ellipse cx="240" cy="214" rx="122" ry="30" fill="#fffaf6"/><ellipse cx="240" cy="214" rx="104" ry="22" fill="#e2cfc7"/>
+   <path d="M146 212C160 176 196 188 208 164C220 138 246 128 262 106C262 140 292 150 296 174C304 192 330 188 334 212C300 236 180 236 146 212Z" fill="#fff"/>
+   <path d="M182 210C214 214 246 194 250 160M226 220C262 220 290 206 288 184" fill="none" stroke="#dccac3" stroke-width="5" stroke-linecap="round"/>
+   <path d="M150 292H232" stroke="var(--glow)" stroke-width="5" stroke-linecap="round"/><path d="M150 310H204" stroke="#a89891" stroke-width="4" stroke-linecap="round"/>`
+   +[[96,132,1.1],[392,120,1.4],[356,62,.8]].map(([x,y,s])=>`<path transform="translate(${x} ${y}) scale(${s})" d="M0 -30C14 -10 20 0 20 10A20 20 0 0 1 -20 10C-20 0 -14 -10 0 -30Z" fill="var(--a2)" opacity=".85"/>`).join('')),
+ laser:()=>svg(range(77,i=>{const x=60+i%11*36,y=300+(i/11|0)*18,d=Math.hypot(x-240,(y-318)*2.2);return `<circle cx="${x}" cy="${y}" r="${d<100?6:3}" fill="${d<100?'var(--a)':'#6f8088'}"/>`})
+   +`<path d="M206 176L150 318H330L274 176Z" fill="var(--a)" opacity=".3"/><path d="M228 176L208 318H272L252 176Z" fill="var(--a2)" opacity=".5"/>
+   <ellipse cx="240" cy="318" rx="92" ry="22" fill="none" stroke="var(--a2)" stroke-width="3"/>
+   <path d="M196 30Q240 8 284 30L290 142Q240 160 190 142Z" fill="#eef2f3"/><path d="M256 18Q274 22 284 30L290 142Q278 148 262 151Z" fill="#aebcc2"/>
+   <path d="M198 146Q240 160 282 146L276 178Q240 188 204 178Z" fill="#39474e"/><rect x="224" y="58" width="32" height="50" rx="8" fill="#141b1f"/><circle cx="240" cy="83" r="7" fill="var(--a)"/>`),
+ wax:()=>svg(`<ellipse cx="240" cy="372" rx="146" ry="14" fill="#000" opacity=".45"/>
+   <path d="M120 236H360L340 342Q336 366 308 366H172Q144 366 140 342Z" fill="#dfe6e8"/><path d="M296 236H360L340 342Q336 366 308 366H264Q296 340 296 236Z" fill="#9fb0b7"/>
+   <ellipse cx="240" cy="236" rx="120" ry="28" fill="#f4f7f8"/><ellipse cx="240" cy="236" rx="104" ry="21" fill="#d98a2b"/><ellipse cx="222" cy="231" rx="54" ry="8" fill="#f7c36b"/>
+   <path d="M352 14L376 28L272 178Q256 190 244 178Q238 168 246 154Z" fill="#c99b6c"/><path d="M364 21L376 28L272 178Q264 184 257 183Z" fill="#8f6642"/>
+   <path d="M280 116L300 128L272 172Q264 190 258 236H238C244 200 234 186 240 166Z" fill="#eda63f"/><path d="M276 128L252 166Q248 190 248 226" fill="none" stroke="#ffe0a3" stroke-width="4" stroke-linecap="round"/>`)
+};
+
+/* ── Services: edit names, text and treatments here ── */
+const SERV=[
+ ['nails','Nails','From a neat everyday manicure to French tips and detailed nail art.',['Manicure','Pedicure','Gel polish','Nail art']],
+ ['hair','Hair','Colour, cuts and long, glossy waves for a normal Tuesday or a wedding.',['Cut','Blow-dry','Colour','Event styling']],
+ ['lashes','Lashes','A lifted, fuller lash line, as soft or as bold as you like it.',['Lash extensions','Lash lift','Refill']],
+ ['skin','Skin care','Facials chosen around what your skin needs that day.',['Classic facial','Deep cleansing','Hydrating facial']],
+ ['laser','Laser','Laser hair removal, planned over sessions with the team.',['Consultation','Small area','Large area']],
+ ['wax','Waxing','Quick, careful waxing for face and body.',['Face','Arms','Legs']]
+];
+const chosen=new Set();
+$('tabs').innerHTML=SERV.map((s,i)=>`<button type="button" role="tab" id="t-${s[0]}" aria-controls="panel" data-i="${i}"><span>${s[1]}</span></button>`).join('');
+const show=i=>{
+  const [id,name,text,list]=SERV[i];
+  [...$('tabs').children].forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});
+  $('panel').setAttribute('aria-labelledby','t-'+id);
+  $('art').innerHTML=ART[id]();$('sname').textContent=name;$('stext').textContent=text;
+  $('picks').innerHTML=list.map((t,k)=>`<label class="pick"><input type="checkbox" id="p-${id}-${k}" value="${name}: ${t}"${chosen.has(name+': '+t)?' checked':''}>${t}</label>`).join('');
+};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)};
+$('tabs').onkeydown=e=>{
+  const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;
+  e.preventDefault();const i=(+document.activeElement.dataset.i+d+SERV.length)%SERV.length;show(i);$('tabs').children[i].focus();
+};
+$('picks').onchange=e=>{e.target.checked?chosen.add(e.target.value):chosen.delete(e.target.value);write()};
+
+/* ── Opening hours, always in Beirut time ── */
+const OPEN=10,CLOSE=19,DAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+const parts=Object.fromEntries(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Beirut',weekday:'long',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
+const hr=+parts.hour,today=parts.weekday;
+$('hours').innerHTML=[1,2,3,4,5,6,0].map(d=>`<div class="day${DAYS[d]===today?' now':''}"><span>${DAYS[d]}</span><div class="track">${d?'<i>10 am to 7 pm</i>':'<span class="shut">Closed</span>'}</div></div>`).join('');
+$('open').textContent=today==='Sunday'?'Closed on Sundays. Open Monday from 10 am.':hr<OPEN?'Usual hours today: 10 am to 7 pm':hr<CLOSE?'Usually open now, until 7 pm':'Usually closed by now. Hours are 10 am to 7 pm, Monday to Saturday.';
+
+/* ── Booking message ── */
+$('day').min=`${parts.year}-${parts.month}-${parts.day}`;
+$('time').innerHTML='<option value="">Any time</option>'+range((CLOSE-OPEN)*2,i=>{const h=OPEN+(i>>1),t=`${h%12||12}:${i%2?'30':'00'} ${h<12?'am':'pm'}`;return `<option>${t}</option>`});
+const write=()=>{
+  const [y,m,d]=$('day').value.split('-').map(Number),date=y?new Date(y,m-1,d):null;
+  const past=date&&$('day').value<$('day').min,sun=date&&date.getDay()===0;
+  $('warn').textContent=past?'That day has passed. Please pick another.':sun?'The salon is closed on Sundays. Please pick another day.':'';
+  const when=date&&!sun&&!past?date.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'}):'the first day you have free';
+  const n=$('name').value.trim();
+  const t=`Hi Velmira, I’d like to book a visit.\n\n${chosen.size?[...chosen].map(c=>'• '+c).join('\n'):'• (tick treatments above to add them)'}\n\nDay: ${when}\nTime: ${$('time').value||'any time'}${n?'\nName: '+n:''}`;
+  $('text').textContent=t;
+  $('send').href=`https://wa.me/${PHONE}?text=`+encodeURIComponent(t.replace('• (tick treatments above to add them)\n\n',''));
+};
+$('form').oninput=write;$('form').onsubmit=e=>e.preventDefault();
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText($('text').textContent);$('copy').textContent='Copied'}
+  catch{getSelection().selectAllChildren($('text'));$('copy').textContent='Selected, now copy'}
+  setTimeout(()=>$('copy').textContent='Copy text',2000);
+};
+show(0);write();
+}
+</script>
+<!-- PREVIEW: calls, messages, emails and bookings are switched off. The business is made up, so keep this block -->
+<style>
+.preview-off{position:fixed;left:50%;bottom:76px;z-index:99;transform:translateX(-50%);width:max-content;max-width:min(440px,calc(100vw - 32px));padding:14px 18px;border:1px solid #fff;border-radius:8px;background:#111;color:#fff;font-size:16px;font-weight:500;line-height:1.4;text-align:center}
+.preview-off:empty{display:none}
+</style>
+<div class="preview-off" role="status"></div>
+<script>
+{
+const note=document.querySelector('.preview-off');let timer;
+const stop=e=>{
+  const a=e.target.closest('a[href]');
+  if(!a||e.defaultPrevented||!/^(tel:|mailto:|sms:|https:\/\/(wa\.me|(www\.)?vezeeta\.com)\/)/.test(a.href))return;
+  e.preventDefault();
+  note.textContent=document.documentElement.lang==='ar'?'هذه معاينة للتصميم. زر التواصل متوقف حالياً.':'This is a design preview. Contact buttons are switched off.';
+  clearTimeout(timer);timer=setTimeout(()=>note.textContent='',5000);
+};
+addEventListener('click',stop);addEventListener('auxclick',stop);
+}
+</script>
+</body>
+</html>
