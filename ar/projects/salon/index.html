@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/_astro/host-grotesk-latin-wght-normal.CBa0fl4q.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/_astro/readex-pro-arabic-wght-normal.LoHbcz4b.woff2" crossorigin>
-<link rel="stylesheet" href="/_astro/Base.EWpyT7i4.css"></head>
+<link rel="stylesheet" href="/_astro/Base.C2c59oN3.css"></head>
 <body>
 <a class="skip" href="#top">انتقلوا إلى المحتوى</a>
 <header><div class="w">
@@ -34,10 +34,13 @@
   <nav aria-label="القائمة الرئيسية"><a href="/ar/#services">خدماتنا</a><a href="/ar/#projects">مشاريعنا</a><a href="/ar/#process">طريقة العمل</a><a href="/ar/about/">من نحن</a></nav>
   <div class="side">
     <!-- Language switch: a link to the same page in the other language, so it also works without scripts -->
-    <a class="switch" dir="ltr" href="/projects/salon/" lang="en" hreflang="en" title="English"><span aria-hidden="false">EN</span><span class="on" aria-hidden="true">ع</span></a>
+    <a class="switch ar" dir="ltr" href="/projects/salon/" lang="en" hreflang="en" title="English">
+      <span aria-hidden="false"><b class="full">English</b><b class="short">EN</b></span><span aria-hidden="true"><b class="full">العربية</b><b class="short">ع</b></span>
+    </a>
     <a class="btn" href="/ar/#contact">تواصلوا معنا</a>
   </div>
 </div></header>
+<script type="module">var e=`language-switch`,t=document.querySelector(`.switch`),n=[...document.querySelectorAll(`main section`)];t.addEventListener(`pointerenter`,()=>{document.head.append(Object.assign(document.createElement(`link`),{rel:`prefetch`,href:t.href}))},{once:!0}),t.addEventListener(`click`,r=>{if(r.ctrlKey||r.metaKey||r.shiftKey||r.altKey)return;t.classList.add(`go`);let i=n.findLastIndex(e=>e.getBoundingClientRect().top<=innerHeight/3),a=n[i]?.getBoundingClientRect();try{a&&scrollY>0&&sessionStorage.setItem(e,JSON.stringify({path:t.pathname,index:i,part:(innerHeight/3-a.top)/a.height}))}catch{}}),addEventListener(`pageshow`,()=>t.classList.remove(`go`));try{let{path:t,index:r,part:i}=JSON.parse(sessionStorage.getItem(e)||`{}`);sessionStorage.removeItem(e);let a=t===location.pathname&&n[r]?.getBoundingClientRect();a&&scrollTo({top:scrollY+a.top+i*a.height-innerHeight/3,behavior:`instant`})}catch{}</script>
 <main id="top" tabindex="-1">
 
 <section class="case-top"><div class="w">
