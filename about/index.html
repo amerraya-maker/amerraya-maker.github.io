@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <title>About Amer Raya | ARTechnology</title>
@@ -8,10 +8,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#010704">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="ARTechnology">
 <meta property="og:title" content="About Amer Raya | ARTechnology">
 <meta property="og:description" content="Amer Raya has worked in software since 2007 as a developer and support engineer. Read about his work history and education.">
 <link rel="canonical" href="https://amerraya-maker.github.io/about/">
+<link rel="alternate" hreflang="en" href="https://amerraya-maker.github.io/about/">
+<link rel="alternate" hreflang="ar" href="https://amerraya-maker.github.io/ar/about/">
 <meta property="og:url" content="https://amerraya-maker.github.io/about/">
 <meta property="og:image" content="https://amerraya-maker.github.io/sharing.jpg">
 <meta property="og:image:width" content="1200">
@@ -20,12 +23,13 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/_astro/host-grotesk-latin-wght-normal.CBa0fl4q.woff2" crossorigin>
-<link rel="stylesheet" href="/_astro/Base.BhIrIhNj.css"></head>
+
+<link rel="stylesheet" href="/_astro/Base.CpclFHzT.css"></head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
 <header><div class="w">
   <a class="logo" href="/#top"><img src="/_astro/logo-on-dark.Bz7pAhI6.svg" alt="ARTechnology" width="359" height="64"></a>
-  <nav aria-label="Main"><a href="/#services">Services</a><a href="/#projects">Projects</a><a href="/#process">Process</a><a href="/about/" aria-current="page">About</a></nav>
+  <nav aria-label="Main"><a href="/#services">Services</a><a href="/#projects">Projects</a><a href="/#process">Process</a><a href="/about/" aria-current="page">About</a><a class="lang" href="/ar/about/" lang="ar" hreflang="ar">العربية</a></nav>
   <a class="btn" href="/#contact">Get in touch</a>
 </div></header>
 <main id="top" tabindex="-1">
@@ -71,12 +75,12 @@
     </div><div class="art" data-art="deploy"></div></div>
     <div class="job" role="tabpanel" id="p2" aria-labelledby="t2"><div>
       <span class="when">May 2012 to Mar 2015</span><h3>Customer Support Engineer</h3>
-      <p>Integrated Digital Systems (IDS), full-time. The client's direct contact after the sale.</p>
+      <p>Integrated Digital Systems (IDS), full-time. The client&#39;s direct contact after the sale.</p>
       <ul><li>Resolved problems by phone, or on site when needed</li><li>Planned client training and followed up afterwards</li><li>Set up computers, operating systems and software</li><li>Installed networking hardware and tested networks</li><li>Reported bugs and their solutions to development</li></ul>
     </div><div class="art" data-art="desk"></div></div>
     <div class="job" role="tabpanel" id="p3" aria-labelledby="t3"><div>
       <span class="when">Sep 2007 to Nov 2011</span><h3>Software Developer</h3>
-      <p>ACI, Beirut, full-time. Worked on BEE 2, the company's ERP system.</p>
+      <p>ACI, Beirut, full-time. Worked on BEE 2, the company&#39;s ERP system.</p>
       <ul><li>Designed and built the payroll module</li><li>Designed the ERP database</li><li>Tested and maintained the system</li><li>Trained the payroll support team</li><li>Presented demos to top management</li></ul>
     </div><div class="art" data-art="payroll"></div></div>
   </div>
@@ -85,11 +89,11 @@
 <section id="contact">
   <svg class="lines" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 300H480L566 0M620 400L735 0M700 120H1200M650 295H1200"></path></svg>
   <div class="w">
-    <div><h2>Need a website or an application?</h2><p>Write a few lines about your business and what you want to build. We'll reply by email.</p>
+    <div><h2>Need a website or an application?</h2><p>Write a few lines about your business and what you want to build. We&#39;ll reply by email.</p>
       <dl><div><dt>Based in</dt><dd>Beirut, Lebanon</dd></div><div><dt>Works on</dt><dd>Websites and applications</dd></div></dl></div>
-    <form id="message-form" action="https://formspree.io/f/xzegyvvg" method="post">
+    <form id="message-form" action="https://formspree.io/f/xzegyvvg" method="post" data-send="Send message" data-sending="Sending..." data-missing="Please fill in your name and message." data-off="This form is not connected yet, so your message was not sent." data-sent="Thank you. Your message was sent." data-failed="Your message could not be sent. Your text is still here, so please check your connection and try again.">
       <label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" maxlength="100" required>
-      <label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+      <label for="f-email">Your email</label><input id="f-email" name="email" type="email" dir="ltr" autocomplete="email" maxlength="200" required>
       <label for="f-message">Your message</label><textarea id="f-message" name="message" rows="5" maxlength="5000" required></textarea>
       <!-- Hidden trap: people never see it, spam programs fill it in -->
       <div hidden><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" tabindex="-1" autocomplete="off"></div>
@@ -99,10 +103,10 @@
     </form>
   </div>
 </section>
-<script type="module">var e=document.getElementById(`message-form`),t=document.getElementById(`f-status`),n=e.querySelector(`button`),r=(e,n=``)=>{t.textContent=e,t.className=n},i=!1;e.addEventListener(`submit`,async t=>{if(t.preventDefault(),i)return;let a=Object.fromEntries([...new FormData(e)].map(([e,t])=>[e,String(t).trim()]));if(!a.name||!a.message)return r(`Please fill in your name and message.`,`bad`);let o=e.getAttribute(`action`);if(!o)return r(`This form is not connected yet, so your message was not sent.`,`bad`);i=!0,n.textContent=`Sending...`,r(``);try{let t=await fetch(o,{method:`POST`,headers:{"Content-Type":`application/json`,Accept:`application/json`},body:JSON.stringify(a),signal:AbortSignal.timeout(2e4)});if(!t.ok)throw Error(String(t.status));e.reset(),r(`Thank you. Your message was sent.`,`good`)}catch{r(`Your message could not be sent. Your text is still here, so please check your connection and try again.`,`bad`)}i=!1,n.textContent=`Send message`});</script>
+<script type="module">var e=document.getElementById(`message-form`),t=document.getElementById(`f-status`),n=e.querySelector(`button`),r=e.dataset,i=(e=``,n=``)=>{t.textContent=e,t.className=n},a=!1;e.addEventListener(`submit`,async t=>{if(t.preventDefault(),a)return;let o=Object.fromEntries([...new FormData(e)].map(([e,t])=>[e,String(t).trim()]));if(!o.name||!o.message)return i(r.missing,`bad`);let s=e.getAttribute(`action`);if(!s)return i(r.off,`bad`);a=!0,n.textContent=r.sending,i();try{let t=await fetch(s,{method:`POST`,headers:{"Content-Type":`application/json`,Accept:`application/json`},body:JSON.stringify(o),signal:AbortSignal.timeout(2e4)});if(!t.ok)throw Error(String(t.status));e.reset(),i(r.sent,`good`)}catch{i(r.failed,`bad`)}a=!1,n.textContent=r.send});</script>
 
 </main>
 <footer><div class="w"><span>© 2026 ARTechnology</span><a href="#top">Back to top</a></div></footer>
 </body>
 </html>
-<script type="module" src="/_astro/about.astro_astro_type_script_index_0_lang.DIXs01Rc.js"></script>
+<script type="module" src="/_astro/about.astro_astro_type_script_index_0_lang.CRP-Ffn4.js"></script>
