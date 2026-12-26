@@ -21,7 +21,7 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/_astro/host-grotesk-latin-wght-normal.CBa0fl4q.woff2" crossorigin>
-<link rel="stylesheet" href="/_astro/Base.ByuWiYDS.css"></head>
+<link rel="stylesheet" href="/_astro/Base.BhIrIhNj.css"></head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
 <header><div class="w">
@@ -60,10 +60,21 @@
 <section id="contact">
   <svg class="lines" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M0 300H480L566 0M620 400L735 0M700 120H1200M650 295H1200"></path></svg>
   <div class="w">
-    <div><h2>Need a website or an application?</h2><p>Send us a message on LinkedIn with a few lines about your business and what you want to build.</p><a class="btn" href="https://www.linkedin.com/in/amer-raya-b98584a8" target="_blank" rel="noopener">Message us on LinkedIn</a></div>
-    <dl><div><dt>Based in</dt><dd>Beirut, Lebanon</dd></div><div><dt>Works on</dt><dd>Websites and applications</dd></div></dl>
+    <div><h2>Need a website or an application?</h2><p>Write a few lines about your business and what you want to build. We'll reply by email.</p>
+      <dl><div><dt>Based in</dt><dd>Beirut, Lebanon</dd></div><div><dt>Works on</dt><dd>Websites and applications</dd></div></dl></div>
+    <form id="message-form" action="https://formspree.io/f/xzegyvvg" method="post">
+      <label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" maxlength="100" required>
+      <label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+      <label for="f-message">Your message</label><textarea id="f-message" name="message" rows="5" maxlength="5000" required></textarea>
+      <!-- Hidden trap: people never see it, spam programs fill it in -->
+      <div hidden><label for="f-trap">Leave this empty</label><input id="f-trap" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <button class="btn">Send message</button>
+      <small>We only use your details to answer your message.</small>
+      <output id="f-status" for="f-name f-email f-message"></output>
+    </form>
   </div>
 </section>
+<script type="module">var e=document.getElementById(`message-form`),t=document.getElementById(`f-status`),n=e.querySelector(`button`),r=(e,n=``)=>{t.textContent=e,t.className=n},i=!1;e.addEventListener(`submit`,async t=>{if(t.preventDefault(),i)return;let a=Object.fromEntries([...new FormData(e)].map(([e,t])=>[e,String(t).trim()]));if(!a.name||!a.message)return r(`Please fill in your name and message.`,`bad`);let o=e.getAttribute(`action`);if(!o)return r(`This form is not connected yet, so your message was not sent.`,`bad`);i=!0,n.textContent=`Sending...`,r(``);try{let t=await fetch(o,{method:`POST`,headers:{"Content-Type":`application/json`,Accept:`application/json`},body:JSON.stringify(a),signal:AbortSignal.timeout(2e4)});if(!t.ok)throw Error(String(t.status));e.reset(),r(`Thank you. Your message was sent.`,`good`)}catch{r(`Your message could not be sent. Your text is still here, so please check your connection and try again.`,`bad`)}i=!1,n.textContent=`Send message`});</script>
 
 </main>
 <footer><div class="w"><span>© 2026 ARTechnology</span><a href="#top">Back to top</a></div></footer>
