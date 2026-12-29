@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/_astro/host-grotesk-latin-wght-normal.CBa0fl4q.woff2" crossorigin>
 
-<link rel="stylesheet" href="/_astro/Base.C2c59oN3.css"></head>
+<link rel="stylesheet" href="/_astro/Base.BvK-Nf15.css"></head>
 <body>
 <a class="skip" href="#top">Skip to the content</a>
 <header><div class="w">
@@ -114,7 +114,26 @@
 <script type="module">var e=document.getElementById(`message-form`),t=document.getElementById(`f-status`),n=e.querySelector(`button`),r=e.dataset,i=(e=``,n=``)=>{t.textContent=e,t.className=n},a=!1;e.addEventListener(`submit`,async t=>{if(t.preventDefault(),a)return;let o=Object.fromEntries([...new FormData(e)].map(([e,t])=>[e,String(t).trim()]));if(!o.name||!o.message)return i(r.missing,`bad`);let s=e.getAttribute(`action`);if(!s)return i(r.off,`bad`);a=!0,n.textContent=r.sending,i();try{let t=await fetch(s,{method:`POST`,headers:{"Content-Type":`application/json`,Accept:`application/json`},body:JSON.stringify(o),signal:AbortSignal.timeout(2e4)});if(!t.ok)throw Error(String(t.status));e.reset(),i(r.sent,`good`)}catch{i(r.failed,`bad`)}a=!1,n.textContent=r.send});</script>
 
 </main>
-<footer><div class="w"><span>© 2026 ARTechnology</span><a href="#top">Back to top</a></div></footer>
+<footer><div class="w">
+<span>© 2026 ARTechnology</span>
+<span id="visits" hidden data-stats="https://artechlb.goatcounter.com" data-host="artechlb.com">Page visits: <bdi></bdi></span>
+<a href="#top">Back to top</a>
+</div></footer>
+<script>
+  // Runs on the live site only. If the service is blocked or down, the counter stays hidden.
+  (() => {
+    const box = document.getElementById('visits'), { stats, host } = box.dataset;
+    if (location.hostname !== host) return;
+    const s = document.createElement('script');
+    s.async = true; s.dataset.goatcounter = stats + '/count'; s.src = 'https://gc.zgo.at/count.js';
+    document.head.append(s);
+    fetch(stats + '/counter/TOTAL.json').then(r => r.ok ? r.json() : {}).then(({ count }) => {
+      if (!/[1-9]/.test(count)) return; // nothing to show before the first visit
+      box.querySelector('bdi').textContent = count;
+      box.hidden = false;
+    }).catch(() => {});
+  })();
+</script>
 </body>
 </html>
 <script type="module" src="/_astro/about.astro_astro_type_script_index_0_lang.CRP-Ffn4.js"></script>
